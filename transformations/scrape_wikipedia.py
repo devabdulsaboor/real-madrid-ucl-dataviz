@@ -6,7 +6,7 @@ import pandas as pd
 from bs4 import BeautifulSoup
 
 HEADERS = {
-    "User-Agent": "BicoccaDataMgmtUCL/1.0 (https://github.com; a.gul5@campus.unimib.it)"
+    "User-Agent": "BicoccaDataVizUCL/1.0 (https://github.com; a.gul5@campus.unimib.it)"
 }
 
 BASE_URL = "https://" + "en.wikipedia.org" + "/wiki/"
@@ -180,11 +180,11 @@ def scrape_ucl_matches_and_goals():
 
         time.sleep(1)
 
-    os.makedirs("data/raw", exist_ok=True)
+    os.makedirs("raw-data", exist_ok=True)
     df_matches = pd.DataFrame(all_matches)
     df_goals = pd.DataFrame(all_goals)
-    df_matches.to_csv("data/raw/ucl_matches_raw.csv", index=False)
-    df_goals.to_csv("data/raw/ucl_goals_raw.csv", index=False)
+    df_matches.to_csv("raw-data/ucl_matches_raw.csv", index=False)
+    df_goals.to_csv("raw-data/ucl_goals_raw.csv", index=False)
     print(f"Saved {len(df_matches)} total matches and {len(df_goals)} goals.")
 
 def scrape_real_madrid_squads():
@@ -214,8 +214,8 @@ def scrape_real_madrid_squads():
         time.sleep(1)
 
     df_squad = pd.DataFrame(squad_rows)
-    df_squad.to_csv("data/raw/rm_squad_raw.csv", index=False)
-    print(f"Saved {len(df_squad)} Real Madrid squad season records to data/raw/rm_squad_raw.csv.")
+    df_squad.to_csv("raw-data/rm_squad_raw.csv", index=False)
+    print(f"Saved {len(df_squad)} Real Madrid squad season records to raw-data/rm_squad_raw.csv.")
 
 if __name__ == "__main__":
     scrape_ucl_matches_and_goals()

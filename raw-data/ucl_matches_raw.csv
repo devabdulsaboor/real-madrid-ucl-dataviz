@@ -1,0 +1,376 @@
+match_id,season,stage,match_date,home_team,away_team,score_raw,stadium_raw,attendance_raw,source_url
+UCL_2015-16_001,2015-16,Group Stage,15 September 2015 ( 2015-09-15 ),Paris Saint-Germain,Malmö FF,2–0,Parc des Princes,"46,612",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_002,2015-16,Group Stage,15 September 2015 ( 2015-09-15 ),Real Madrid,Shakhtar Donetsk,4–0,Santiago Bernabéu,"66,389",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_003,2015-16,Group Stage,30 September 2015 ( 2015-09-30 ),Shakhtar Donetsk,Paris Saint-Germain,0–3,Arena Lviv,"32,730",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_004,2015-16,Group Stage,30 September 2015 ( 2015-09-30 ),Malmö FF,Real Madrid,0–2,Swedbank Stadion,"20,500",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_005,2015-16,Group Stage,21 October 2015 ( 2015-10-21 ),Malmö FF,Shakhtar Donetsk,1–0,Swedbank Stadion,"20,500",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_006,2015-16,Group Stage,21 October 2015 ( 2015-10-21 ),Paris Saint-Germain,Real Madrid,0–0,Parc des Princes,"46,858",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_007,2015-16,Group Stage,3 November 2015 ( 2015-11-03 ),Shakhtar Donetsk,Malmö FF,4–0,Arena Lviv,"23,712",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_008,2015-16,Group Stage,3 November 2015 ( 2015-11-03 ),Real Madrid,Paris Saint-Germain,1–0,Santiago Bernabéu,"78,300",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_009,2015-16,Group Stage,25 November 2015 ( 2015-11-25 ),Malmö FF,Paris Saint-Germain,0–5,Swedbank Stadion,"20,500",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_010,2015-16,Group Stage,25 November 2015 ( 2015-11-25 ),Shakhtar Donetsk,Real Madrid,3–4,Arena Lviv,"33,990",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_011,2015-16,Group Stage,8 December 2015 ( 2015-12-08 ),Paris Saint-Germain,Shakhtar Donetsk,2–0,Parc des Princes,"44,408",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_012,2015-16,Group Stage,8 December 2015 ( 2015-12-08 ),Real Madrid,Malmö FF,8–0,Santiago Bernabéu,"60,663",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_013,2015-16,Group Stage,15 September 2015 ( 2015-09-15 ),VfL Wolfsburg,CSKA Moscow,1–0,Volkswagen Arena,"20,126",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_014,2015-16,Group Stage,15 September 2015 ( 2015-09-15 ),PSV Eindhoven,Manchester United,2–1,Philips Stadion,"35,292",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_015,2015-16,Group Stage,30 September 2015 ( 2015-09-30 ),Manchester United,VfL Wolfsburg,2–1,Old Trafford,"74,811",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_016,2015-16,Group Stage,30 September 2015 ( 2015-09-30 ),CSKA Moscow,PSV Eindhoven,3–2,Arena Khimki,"16,152",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_017,2015-16,Group Stage,21 October 2015 ( 2015-10-21 ),CSKA Moscow,Manchester United,1–1,Arena Khimki,"18,456",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_018,2015-16,Group Stage,21 October 2015 ( 2015-10-21 ),VfL Wolfsburg,PSV Eindhoven,2–0,Volkswagen Arena,"23,375",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_019,2015-16,Group Stage,3 November 2015 ( 2015-11-03 ),Manchester United,CSKA Moscow,1–0,Old Trafford,"75,165",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_020,2015-16,Group Stage,3 November 2015 ( 2015-11-03 ),PSV Eindhoven,VfL Wolfsburg,2–0,Philips Stadion,"35,000",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_021,2015-16,Group Stage,25 November 2015 ( 2015-11-25 ),CSKA Moscow,VfL Wolfsburg,0–2,Arena Khimki,"16,450",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_022,2015-16,Group Stage,25 November 2015 ( 2015-11-25 ),Manchester United,PSV Eindhoven,0–0,Old Trafford,"75,321",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_023,2015-16,Group Stage,8 December 2015 ( 2015-12-08 ),VfL Wolfsburg,Manchester United,3–2,Volkswagen Arena,"26,400",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_024,2015-16,Group Stage,8 December 2015 ( 2015-12-08 ),PSV Eindhoven,CSKA Moscow,2–1,Philips Stadion,"34,000",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_025,2015-16,Group Stage,15 September 2015 ( 2015-09-15 ),Galatasaray,Atlético Madrid,0–2,Türk Telekom Arena,"33,469",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_026,2015-16,Group Stage,15 September 2015 ( 2015-09-15 ),Benfica,Astana,2–0,Estádio da Luz,"32,799",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_027,2015-16,Group Stage,30 September 2015 ( 2015-09-30 ),Astana,Galatasaray,2–2,Astana Arena,"27,264",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_028,2015-16,Group Stage,30 September 2015 ( 2015-09-30 ),Atlético Madrid,Benfica,1–2,Vicente Calderón,"40,938",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_029,2015-16,Group Stage,21 October 2015 ( 2015-10-21 ),Atlético Madrid,Astana,4–0,Vicente Calderón,"33,853",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_030,2015-16,Group Stage,21 October 2015 ( 2015-10-21 ),Galatasaray,Benfica,2–1,Türk Telekom Arena,"33,615",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_031,2015-16,Group Stage,3 November 2015 ( 2015-11-03 ),Astana,Atlético Madrid,0–0,Astana Arena,"29,231",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_032,2015-16,Group Stage,3 November 2015 ( 2015-11-03 ),Benfica,Galatasaray,2–1,Estádio da Luz,"35,726",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_033,2015-16,Group Stage,25 November 2015 ( 2015-11-25 ),Astana,Benfica,2–2,Astana Arena,"15,089",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_034,2015-16,Group Stage,25 November 2015 ( 2015-11-25 ),Atlético Madrid,Galatasaray,2–0,Vicente Calderón,"35,753",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_035,2015-16,Group Stage,8 December 2015 ( 2015-12-08 ),Galatasaray,Astana,1–1,Türk Telekom Arena,"26,464",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_036,2015-16,Group Stage,8 December 2015 ( 2015-12-08 ),Benfica,Atlético Madrid,1–2,Estádio da Luz,"47,630",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_037,2015-16,Group Stage,15 September 2015 ( 2015-09-15 ),Manchester City,Juventus,1–2,City of Manchester Stadium,"50,363",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_038,2015-16,Group Stage,15 September 2015 ( 2015-09-15 ),Sevilla,Borussia Mönchengladbach,3–0,Ramón Sánchez Pizjuán,"36,959",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_039,2015-16,Group Stage,30 September 2015 ( 2015-09-30 ),Borussia Mönchengladbach,Manchester City,1–2,Stadion im Borussia-Park,"46,217",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_040,2015-16,Group Stage,30 September 2015 ( 2015-09-30 ),Juventus,Sevilla,2–0,Juventus Stadium,"36,499",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_041,2015-16,Group Stage,21 October 2015 ( 2015-10-21 ),Juventus,Borussia Mönchengladbach,0–0,Juventus Stadium,"40,940",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_042,2015-16,Group Stage,21 October 2015 ( 2015-10-21 ),Manchester City,Sevilla,2–1,City of Manchester Stadium,"45,595",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_043,2015-16,Group Stage,3 November 2015 ( 2015-11-03 ),Borussia Mönchengladbach,Juventus,1–1,Stadion im Borussia-Park,"46,217",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_044,2015-16,Group Stage,3 November 2015 ( 2015-11-03 ),Sevilla,Manchester City,1–3,Ramón Sánchez Pizjuán,"39,261",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_045,2015-16,Group Stage,25 November 2015 ( 2015-11-25 ),Juventus,Manchester City,1–0,Juventus Stadium,"38,193",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_046,2015-16,Group Stage,25 November 2015 ( 2015-11-25 ),Borussia Mönchengladbach,Sevilla,4–2,Stadion im Borussia-Park,"45,177",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_047,2015-16,Group Stage,8 December 2015 ( 2015-12-08 ),Manchester City,Borussia Mönchengladbach,4–2,City of Manchester Stadium,"41,829",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_048,2015-16,Group Stage,8 December 2015 ( 2015-12-08 ),Sevilla,Juventus,1–0,Ramón Sánchez Pizjuán,"35,583",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_049,2015-16,Group Stage,16 September 2015 ( 2015-09-16 ),Bayer Leverkusen,BATE Borisov,4–1,BayArena,"24,280",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_050,2015-16,Group Stage,16 September 2015 ( 2015-09-16 ),Roma,Barcelona,1–1,Stadio Olimpico,"57,836",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_051,2015-16,Group Stage,29 September 2015 ( 2015-09-29 ),Barcelona,Bayer Leverkusen,2–1,Camp Nou,"68,694",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_052,2015-16,Group Stage,29 September 2015 ( 2015-09-29 ),BATE Borisov,Roma,3–2,Borisov Arena,"12,767",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_053,2015-16,Group Stage,20 October 2015 ( 2015-10-20 ),BATE Borisov,Barcelona,0–2,Borisov Arena,"13,074",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_054,2015-16,Group Stage,20 October 2015 ( 2015-10-20 ),Bayer Leverkusen,Roma,4–4,BayArena,"29,412",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_055,2015-16,Group Stage,4 November 2015 ( 2015-11-04 ),Barcelona,BATE Borisov,3–0,Camp Nou,"68,502",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_056,2015-16,Group Stage,4 November 2015 ( 2015-11-04 ),Roma,Bayer Leverkusen,3–2,Stadio Olimpico,"38,361",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_057,2015-16,Group Stage,24 November 2015 ( 2015-11-24 ),BATE Borisov,Bayer Leverkusen,1–1,Borisov Arena,"12,601",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_058,2015-16,Group Stage,24 November 2015 ( 2015-11-24 ),Barcelona,Roma,6–1,Camp Nou,"71,433",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_059,2015-16,Group Stage,9 December 2015 ( 2015-12-09 ),Bayer Leverkusen,Barcelona,1–1,BayArena,"29,412",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_060,2015-16,Group Stage,9 December 2015 ( 2015-12-09 ),Roma,BATE Borisov,0–0,Stadio Olimpico,"29,489",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_061,2015-16,Group Stage,16 September 2015 ( 2015-09-16 ),Dinamo Zagreb,Arsenal,2–1,Stadion Maksimir,"17,840",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_062,2015-16,Group Stage,16 September 2015 ( 2015-09-16 ),Olympiacos,Bayern Munich,0–3,Karaiskakis Stadium,"31,688",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_063,2015-16,Group Stage,29 September 2015 ( 2015-09-29 ),Bayern Munich,Dinamo Zagreb,5–0,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_064,2015-16,Group Stage,29 September 2015 ( 2015-09-29 ),Arsenal,Olympiacos,2–3,Emirates Stadium,"59,428",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_065,2015-16,Group Stage,20 October 2015 ( 2015-10-20 ),Arsenal,Bayern Munich,2–0,Emirates Stadium,"49,824",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_066,2015-16,Group Stage,20 October 2015 ( 2015-10-20 ),Dinamo Zagreb,Olympiacos,0–1,Stadion Maksimir,"13,678",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_067,2015-16,Group Stage,4 November 2015 ( 2015-11-04 ),Bayern Munich,Arsenal,5–1,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_068,2015-16,Group Stage,4 November 2015 ( 2015-11-04 ),Olympiacos,Dinamo Zagreb,2–1,Karaiskakis Stadium,"31,473",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_069,2015-16,Group Stage,24 November 2015 ( 2015-11-24 ),Arsenal,Dinamo Zagreb,3–0,Emirates Stadium,"58,978",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_070,2015-16,Group Stage,24 November 2015 ( 2015-11-24 ),Bayern Munich,Olympiacos,4–0,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_071,2015-16,Group Stage,9 December 2015 ( 2015-12-09 ),Dinamo Zagreb,Bayern Munich,0–2,Stadion Maksimir,"19,681",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_072,2015-16,Group Stage,9 December 2015 ( 2015-12-09 ),Olympiacos,Arsenal,0–3,Karaiskakis Stadium,"31,388",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_073,2015-16,Group Stage,16 September 2015 ( 2015-09-16 ),Dynamo Kyiv,Porto,2–2,Olympic Stadium,"52,369",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_074,2015-16,Group Stage,16 September 2015 ( 2015-09-16 ),Chelsea,Maccabi Tel Aviv,4–0,Stamford Bridge,"40,684",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_075,2015-16,Group Stage,29 September 2015 ( 2015-09-29 ),Maccabi Tel Aviv,Dynamo Kyiv,0–2,Sammy Ofer Stadium,"27,100",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_076,2015-16,Group Stage,29 September 2015 ( 2015-09-29 ),Porto,Chelsea,2–1,Estádio do Dragão,"46,120",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_077,2015-16,Group Stage,20 October 2015 ( 2015-10-20 ),Porto,Maccabi Tel Aviv,2–0,Estádio do Dragão,"35,209",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_078,2015-16,Group Stage,20 October 2015 ( 2015-10-20 ),Dynamo Kyiv,Chelsea,0–0,Olympic Stadium,"60,291",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_079,2015-16,Group Stage,4 November 2015 ( 2015-11-04 ),Maccabi Tel Aviv,Porto,1–3,Sammy Ofer Stadium,"26,646",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_080,2015-16,Group Stage,4 November 2015 ( 2015-11-04 ),Chelsea,Dynamo Kyiv,2–1,Stamford Bridge,"41,241",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_081,2015-16,Group Stage,24 November 2015 ( 2015-11-24 ),Porto,Dynamo Kyiv,0–2,Estádio do Dragão,"31,220",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_082,2015-16,Group Stage,24 November 2015 ( 2015-11-24 ),Maccabi Tel Aviv,Chelsea,0–4,Sammy Ofer Stadium,"29,121",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_083,2015-16,Group Stage,9 December 2015 ( 2015-12-09 ),Dynamo Kyiv,Maccabi Tel Aviv,1–0,Olympic Stadium,475,https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_084,2015-16,Group Stage,9 December 2015 ( 2015-12-09 ),Chelsea,Porto,2–0,Stamford Bridge,"41,096",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_085,2015-16,Group Stage,16 September 2015 ( 2015-09-16 ),Valencia,Zenit Saint Petersburg,2–3,Mestalla,"28,005",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_086,2015-16,Group Stage,16 September 2015 ( 2015-09-16 ),Gent,Lyon,1–1,Ghelamco Arena,"19,601",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_087,2015-16,Group Stage,29 September 2015 ( 2015-09-29 ),Lyon,Valencia,0–1,Stade de Gerland,"33,534",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_088,2015-16,Group Stage,29 September 2015 ( 2015-09-29 ),Zenit Saint Petersburg,Gent,2–1,Petrovsky Stadium,"18,095",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_089,2015-16,Group Stage,20 October 2015 ( 2015-10-20 ),Zenit Saint Petersburg,Lyon,3–1,Petrovsky Stadium,"17,517",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_090,2015-16,Group Stage,20 October 2015 ( 2015-10-20 ),Valencia,Gent,2–1,Mestalla,"38,207",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_091,2015-16,Group Stage,4 November 2015 ( 2015-11-04 ),Lyon,Zenit Saint Petersburg,0–2,Stade de Gerland,"30,173",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_092,2015-16,Group Stage,4 November 2015 ( 2015-11-04 ),Gent,Valencia,1–0,Ghelamco Arena,"19,452",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_093,2015-16,Group Stage,24 November 2015 ( 2015-11-24 ),Zenit Saint Petersburg,Valencia,2–0,Petrovsky Stadium,"17,002",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_094,2015-16,Group Stage,24 November 2015 ( 2015-11-24 ),Lyon,Gent,1–2,Stade de Gerland,"30,206",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_095,2015-16,Group Stage,9 December 2015 ( 2015-12-09 ),Valencia,Lyon,0–2,Mestalla,"32,494",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_096,2015-16,Group Stage,9 December 2015 ( 2015-12-09 ),Gent,Zenit Saint Petersburg,2–1,Ghelamco Arena,"19,978",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_097,2015-16,Round of 16,17 February 2016 ( 2016-02-17 ),Gent,VfL Wolfsburg,2–3,Ghelamco Arena,"19,978",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_098,2015-16,Round of 16,8 March 2016 ( 2016-03-08 ),VfL Wolfsburg,Gent,1–0,Volkswagen Arena,"23,457",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_099,2015-16,Round of 16,17 February 2016 ( 2016-02-17 ),Roma,Real Madrid,0–2,Stadio Olimpico,"55,612",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_100,2015-16,Round of 16,8 March 2016 ( 2016-03-08 ),Real Madrid,Roma,2–0,Santiago Bernabéu,"76,654",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_101,2015-16,Round of 16,16 February 2016 ( 2016-02-16 ),Paris Saint-Germain,Chelsea,2–1,Parc des Princes,"46,505",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_102,2015-16,Round of 16,9 March 2016 ( 2016-03-09 ),Chelsea,Paris Saint-Germain,1–2,Stamford Bridge,"37,591",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_103,2015-16,Round of 16,23 February 2016 ( 2016-02-23 ),Arsenal,Barcelona,0–2,Emirates Stadium,"59,889",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_104,2015-16,Round of 16,16 March 2016 ( 2016-03-16 ),Barcelona,Arsenal,3–1,Camp Nou,"76,092",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_105,2015-16,Round of 16,23 February 2016 ( 2016-02-23 ),Juventus,Bayern Munich,2–2,Juventus Stadium,"41,332",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_106,2015-16,Round of 16,16 March 2016 ( 2016-03-16 ),Bayern Munich,Juventus,4–2 ( a.e.t. ),Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_107,2015-16,Round of 16,24 February 2016 ( 2016-02-24 ),PSV Eindhoven,Atlético Madrid,0–0,Philips Stadion,"34,948",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_108,2015-16,Round of 16,15 March 2016 ( 2016-03-15 ),Atlético Madrid,PSV Eindhoven,0–0 ( a.e.t. ),Vicente Calderón,"50,135",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_109,2015-16,Round of 16,16 February 2016 ( 2016-02-16 ),Benfica,Zenit Saint Petersburg,1–0,Estádio da Luz,"48,615",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_110,2015-16,Round of 16,9 March 2016 ( 2016-03-09 ),Zenit Saint Petersburg,Benfica,1–2,Petrovsky Stadium,"17,688",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_111,2015-16,Round of 16,24 February 2016 ( 2016-02-24 ),Dynamo Kyiv,Manchester City,1–3,Olympic Stadium,"53,691",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_112,2015-16,Round of 16,15 March 2016 ( 2016-03-15 ),Manchester City,Dynamo Kyiv,0–0,City of Manchester Stadium,"43,630",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_113,2015-16,Quarter-finals,6 April 2016 ( 2016-04-06 ),VfL Wolfsburg,Real Madrid,2–0,Volkswagen Arena,"26,400",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_114,2015-16,Quarter-finals,12 April 2016 ( 2016-04-12 ),Real Madrid,VfL Wolfsburg,3–0,Santiago Bernabéu,"76,684",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_115,2015-16,Quarter-finals,5 April 2016 ( 2016-04-05 ),Bayern Munich,Benfica,1–0,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_116,2015-16,Quarter-finals,13 April 2016 ( 2016-04-13 ),Benfica,Bayern Munich,2–2,Estádio da Luz,"63,235",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_117,2015-16,Quarter-finals,5 April 2016 ( 2016-04-05 ),Barcelona,Atlético Madrid,2–1,Camp Nou,"88,534",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_118,2015-16,Quarter-finals,13 April 2016 ( 2016-04-13 ),Atlético Madrid,Barcelona,2–0,Vicente Calderón,"52,851",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_119,2015-16,Quarter-finals,6 April 2016 ( 2016-04-06 ),Paris Saint-Germain,Manchester City,2–2,Parc des Princes,"47,228",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_120,2015-16,Quarter-finals,12 April 2016 ( 2016-04-12 ),Manchester City,Paris Saint-Germain,1–0,City of Manchester Stadium,"53,039",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_121,2015-16,Semi-finals,26 April 2016 ( 2016-04-26 ),Manchester City,Real Madrid,0–0,City of Manchester Stadium,"52,221",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_122,2015-16,Semi-finals,4 May 2016 ( 2016-05-04 ),Real Madrid,Manchester City,1–0,Santiago Bernabéu,"78,300",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_123,2015-16,Semi-finals,27 April 2016 ( 2016-04-27 ),Atlético Madrid,Bayern Munich,1–0,Vicente Calderón,"52,127",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_124,2015-16,Semi-finals,3 May 2016 ( 2016-05-03 ),Bayern Munich,Atlético Madrid,2–1,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_125,2015-16,Final,28 May 2016 ( 2016-05-28 ),Real Madrid,Atlético Madrid,1–1 ( a.e.t. ),San Siro,"71,942",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2016-17_126,2016-17,Group Stage,13 September 2016 ( 2016-09-13 ),Paris Saint-Germain,Arsenal,1–1,Parc des Princes,"46,440",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_127,2016-17,Group Stage,13 September 2016 ( 2016-09-13 ),Basel,Ludogorets Razgrad,1–1,St. Jakob-Park,"30,852",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_128,2016-17,Group Stage,28 September 2016 ( 2016-09-28 ),Ludogorets Razgrad,Paris Saint-Germain,1–3,Vasil Levski National Stadium,"17,155",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_129,2016-17,Group Stage,28 September 2016 ( 2016-09-28 ),Arsenal,Basel,2–0,Emirates Stadium,"59,993",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_130,2016-17,Group Stage,19 October 2016 ( 2016-10-19 ),Arsenal,Ludogorets Razgrad,6–0,Emirates Stadium,"59,944",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_131,2016-17,Group Stage,19 October 2016 ( 2016-10-19 ),Paris Saint-Germain,Basel,3–0,Parc des Princes,"46,488",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_132,2016-17,Group Stage,1 November 2016 ( 2016-11-01 ),Ludogorets Razgrad,Arsenal,2–3,Vasil Levski National Stadium,"30,862",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_133,2016-17,Group Stage,1 November 2016 ( 2016-11-01 ),Basel,Paris Saint-Germain,1–2,St. Jakob-Park,"34,639",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_134,2016-17,Group Stage,23 November 2016 ( 2016-11-23 ),Arsenal,Paris Saint-Germain,2–2,Emirates Stadium,"59,628",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_135,2016-17,Group Stage,23 November 2016 ( 2016-11-23 ),Ludogorets Razgrad,Basel,0–0,Vasil Levski National Stadium,"20,821",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_136,2016-17,Group Stage,6 December 2016 ( 2016-12-06 ),Paris Saint-Germain,Ludogorets Razgrad,2–2,Parc des Princes,"42,650",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_137,2016-17,Group Stage,6 December 2016 ( 2016-12-06 ),Basel,Arsenal,1–4,St. Jakob-Park,"36,000",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_138,2016-17,Group Stage,13 September 2016 ( 2016-09-13 ),Dynamo Kyiv,Napoli,1–2,Olympic Stadium,"35,137",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_139,2016-17,Group Stage,13 September 2016 ( 2016-09-13 ),Benfica,Beşiktaş,1–1,Estádio da Luz,"42,126",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_140,2016-17,Group Stage,28 September 2016 ( 2016-09-28 ),Beşiktaş,Dynamo Kyiv,1–1,Vodafone Park,"33,938",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_141,2016-17,Group Stage,28 September 2016 ( 2016-09-28 ),Napoli,Benfica,4–2,Stadio San Paolo,"41,281",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_142,2016-17,Group Stage,19 October 2016 ( 2016-10-19 ),Napoli,Beşiktaş,2–3,Stadio San Paolo,"28,502",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_143,2016-17,Group Stage,19 October 2016 ( 2016-10-19 ),Dynamo Kyiv,Benfica,0–2,Olympic Stadium,"25,991",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_144,2016-17,Group Stage,1 November 2016 ( 2016-11-01 ),Beşiktaş,Napoli,1–1,Vodafone Park,"35,552",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_145,2016-17,Group Stage,1 November 2016 ( 2016-11-01 ),Benfica,Dynamo Kyiv,1–0,Estádio da Luz,"51,641",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_146,2016-17,Group Stage,23 November 2016 ( 2016-11-23 ),Beşiktaş,Benfica,3–3,Vodafone Park,"36,063",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_147,2016-17,Group Stage,23 November 2016 ( 2016-11-23 ),Napoli,Dynamo Kyiv,0–0,Stadio San Paolo,"33,736",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_148,2016-17,Group Stage,6 December 2016 ( 2016-12-06 ),Dynamo Kyiv,Beşiktaş,6–0,Olympic Stadium,"14,036",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_149,2016-17,Group Stage,6 December 2016 ( 2016-12-06 ),Benfica,Napoli,1–2,Estádio da Luz,"55,634",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_150,2016-17,Group Stage,13 September 2016 ( 2016-09-13 ),Barcelona,Celtic,7–0,Camp Nou,"73,290",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_151,2016-17,Group Stage,14 September 2016 ( 2016-09-14 ) [ note 3 ],Manchester City,Borussia Mönchengladbach,4–0,City of Manchester Stadium,"30,270",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_152,2016-17,Group Stage,28 September 2016 ( 2016-09-28 ),Borussia Mönchengladbach,Barcelona,1–2,Borussia-Park,"46,283",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_153,2016-17,Group Stage,28 September 2016 ( 2016-09-28 ),Celtic,Manchester City,3–3,Celtic Park,"57,592",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_154,2016-17,Group Stage,19 October 2016 ( 2016-10-19 ),Celtic,Borussia Mönchengladbach,0–2,Celtic Park,"57,814",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_155,2016-17,Group Stage,19 October 2016 ( 2016-10-19 ),Barcelona,Manchester City,4–0,Camp Nou,"96,290",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_156,2016-17,Group Stage,1 November 2016 ( 2016-11-01 ),Borussia Mönchengladbach,Celtic,1–1,Borussia-Park,"46,283",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_157,2016-17,Group Stage,1 November 2016 ( 2016-11-01 ),Manchester City,Barcelona,3–1,City of Manchester Stadium,"53,340",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_158,2016-17,Group Stage,23 November 2016 ( 2016-11-23 ),Celtic,Barcelona,0–2,Celtic Park,"57,937",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_159,2016-17,Group Stage,23 November 2016 ( 2016-11-23 ),Borussia Mönchengladbach,Manchester City,1–1,Borussia-Park,"45,921",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_160,2016-17,Group Stage,6 December 2016 ( 2016-12-06 ),Barcelona,Borussia Mönchengladbach,4–0,Camp Nou,"67,157",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_161,2016-17,Group Stage,6 December 2016 ( 2016-12-06 ),Manchester City,Celtic,1–1,City of Manchester Stadium,"51,297",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_162,2016-17,Group Stage,13 September 2016 ( 2016-09-13 ),Bayern Munich,Rostov,5–0,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_163,2016-17,Group Stage,13 September 2016 ( 2016-09-13 ),PSV Eindhoven,Atlético Madrid,0–1,Philips Stadion,"33,989",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_164,2016-17,Group Stage,28 September 2016 ( 2016-09-28 ),Atlético Madrid,Bayern Munich,1–0,Vicente Calderón,"48,242",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_165,2016-17,Group Stage,28 September 2016 ( 2016-09-28 ),Rostov,PSV Eindhoven,2–2,Olimp-2,"12,646",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_166,2016-17,Group Stage,19 October 2016 ( 2016-10-19 ),Rostov,Atlético Madrid,0–1,Olimp-2,"15,400",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_167,2016-17,Group Stage,19 October 2016 ( 2016-10-19 ),Bayern Munich,PSV Eindhoven,4–1,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_168,2016-17,Group Stage,1 November 2016 ( 2016-11-01 ),Atlético Madrid,Rostov,2–1,Vicente Calderón,"40,392",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_169,2016-17,Group Stage,1 November 2016 ( 2016-11-01 ),PSV Eindhoven,Bayern Munich,1–2,Philips Stadion,"35,000",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_170,2016-17,Group Stage,23 November 2016 ( 2016-11-23 ),Rostov,Bayern Munich,3–2,Olimp-2,"15,211",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_171,2016-17,Group Stage,23 November 2016 ( 2016-11-23 ),Atlético Madrid,PSV Eindhoven,2–0,Vicente Calderón,"37,891",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_172,2016-17,Group Stage,6 December 2016 ( 2016-12-06 ),Bayern Munich,Atlético Madrid,1–0,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_173,2016-17,Group Stage,6 December 2016 ( 2016-12-06 ),PSV Eindhoven,Rostov,0–0,Philips Stadion,"33,400",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_174,2016-17,Group Stage,14 September 2016 ( 2016-09-14 ),Bayer Leverkusen,CSKA Moscow,2–2,BayArena,"23,459",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_175,2016-17,Group Stage,14 September 2016 ( 2016-09-14 ),Tottenham Hotspur,Monaco,1–2,Wembley Stadium,"85,011",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_176,2016-17,Group Stage,27 September 2016 ( 2016-09-27 ),Monaco,Bayer Leverkusen,1–1,Stade Louis II,"8,100",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_177,2016-17,Group Stage,27 September 2016 ( 2016-09-27 ),CSKA Moscow,Tottenham Hotspur,0–1,Arena CSKA,"26,153",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_178,2016-17,Group Stage,18 October 2016 ( 2016-10-18 ),CSKA Moscow,Monaco,1–1,Arena CSKA,"24,125",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_179,2016-17,Group Stage,18 October 2016 ( 2016-10-18 ),Bayer Leverkusen,Tottenham Hotspur,0–0,BayArena,"28,887",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_180,2016-17,Group Stage,2 November 2016 ( 2016-11-02 ),Monaco,CSKA Moscow,3–0,Stade Louis II,"10,029",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_181,2016-17,Group Stage,2 November 2016 ( 2016-11-02 ),Tottenham Hotspur,Bayer Leverkusen,0–1,Wembley Stadium,"85,512",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_182,2016-17,Group Stage,22 November 2016 ( 2016-11-22 ),CSKA Moscow,Bayer Leverkusen,1–1,Arena CSKA,"19,164",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_183,2016-17,Group Stage,22 November 2016 ( 2016-11-22 ),Monaco,Tottenham Hotspur,2–1,Stade Louis II,"13,100",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_184,2016-17,Group Stage,7 December 2016 ( 2016-12-07 ),Bayer Leverkusen,Monaco,3–0,BayArena,"21,928",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_185,2016-17,Group Stage,7 December 2016 ( 2016-12-07 ),Tottenham Hotspur,CSKA Moscow,3–1,Wembley Stadium,"62,034",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_186,2016-17,Group Stage,14 September 2016 ( 2016-09-14 ),Real Madrid,Sporting CP,2–1,Santiago Bernabéu,"72,179",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_187,2016-17,Group Stage,14 September 2016 ( 2016-09-14 ),Legia Warsaw,Borussia Dortmund,0–6,Polish Army Stadium,"27,304",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_188,2016-17,Group Stage,27 September 2016 ( 2016-09-27 ),Borussia Dortmund,Real Madrid,2–2,Westfalenstadion,"65,849",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_189,2016-17,Group Stage,27 September 2016 ( 2016-09-27 ),Sporting CP,Legia Warsaw,2–0,Estádio José Alvalade,"40,094",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_190,2016-17,Group Stage,18 October 2016 ( 2016-10-18 ),Sporting CP,Borussia Dortmund,1–2,Estádio José Alvalade,"46,609",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_191,2016-17,Group Stage,18 October 2016 ( 2016-10-18 ),Real Madrid,Legia Warsaw,5–1,Santiago Bernabéu,"70,251",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_192,2016-17,Group Stage,2 November 2016 ( 2016-11-02 ),Borussia Dortmund,Sporting CP,1–0,Westfalenstadion,"65,849",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_193,2016-17,Group Stage,2 November 2016 ( 2016-11-02 ),Legia Warsaw,Real Madrid,3–3,Polish Army Stadium,0,https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_194,2016-17,Group Stage,22 November 2016 ( 2016-11-22 ),Sporting CP,Real Madrid,1–2,Estádio José Alvalade,"50,046",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_195,2016-17,Group Stage,22 November 2016 ( 2016-11-22 ),Borussia Dortmund,Legia Warsaw,8–4,Westfalenstadion,"55,094",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_196,2016-17,Group Stage,7 December 2016 ( 2016-12-07 ),Real Madrid,Borussia Dortmund,2–2,Santiago Bernabéu,"76,894",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_197,2016-17,Group Stage,7 December 2016 ( 2016-12-07 ),Legia Warsaw,Sporting CP,1–0,Polish Army Stadium,"28,232",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_198,2016-17,Group Stage,14 September 2016 ( 2016-09-14 ),Club Brugge,Leicester City,0–3,Jan Breydel Stadium,"20,970",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_199,2016-17,Group Stage,14 September 2016 ( 2016-09-14 ),Porto,Copenhagen,1–1,Estádio do Dragão,"34,325",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_200,2016-17,Group Stage,27 September 2016 ( 2016-09-27 ),Copenhagen,Club Brugge,4–0,Parken Stadium,"25,605",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_201,2016-17,Group Stage,27 September 2016 ( 2016-09-27 ),Leicester City,Porto,1–0,King Power Stadium,"31,805",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_202,2016-17,Group Stage,18 October 2016 ( 2016-10-18 ),Leicester City,Copenhagen,1–0,King Power Stadium,"31,037",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_203,2016-17,Group Stage,18 October 2016 ( 2016-10-18 ),Club Brugge,Porto,1–2,Jan Breydel Stadium,"23,325",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_204,2016-17,Group Stage,2 November 2016 ( 2016-11-02 ),Copenhagen,Leicester City,0–0,Parken Stadium,"34,146",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_205,2016-17,Group Stage,2 November 2016 ( 2016-11-02 ),Porto,Club Brugge,1–0,Estádio do Dragão,"32,310",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_206,2016-17,Group Stage,22 November 2016 ( 2016-11-22 ),Leicester City,Club Brugge,2–1,King Power Stadium,"31,443",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_207,2016-17,Group Stage,22 November 2016 ( 2016-11-22 ),Copenhagen,Porto,0–0,Parken Stadium,"32,036",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_208,2016-17,Group Stage,7 December 2016 ( 2016-12-07 ),Club Brugge,Copenhagen,0–2,Jan Breydel Stadium,"18,981",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_209,2016-17,Group Stage,7 December 2016 ( 2016-12-07 ),Porto,Leicester City,5–0,Estádio do Dragão,"39,310",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_210,2016-17,Group Stage,14 September 2016 ( 2016-09-14 ),Lyon,Dinamo Zagreb,3–0,Parc Olympique Lyonnais,"43,754",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_211,2016-17,Group Stage,14 September 2016 ( 2016-09-14 ),Juventus,Sevilla,0–0,Juventus Stadium,"33,261",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_212,2016-17,Group Stage,27 September 2016 ( 2016-09-27 ),Sevilla,Lyon,1–0,Ramón Sánchez Pizjuán,"36,741",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_213,2016-17,Group Stage,27 September 2016 ( 2016-09-27 ),Dinamo Zagreb,Juventus,0–4,Stadion Maksimir,"23,875",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_214,2016-17,Group Stage,18 October 2016 ( 2016-10-18 ),Dinamo Zagreb,Sevilla,0–1,Stadion Maksimir,"6,021",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_215,2016-17,Group Stage,18 October 2016 ( 2016-10-18 ),Lyon,Juventus,0–1,Parc Olympique Lyonnais,"53,907",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_216,2016-17,Group Stage,2 November 2016 ( 2016-11-02 ),Sevilla,Dinamo Zagreb,4–0,Ramón Sánchez Pizjuán,"35,215",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_217,2016-17,Group Stage,2 November 2016 ( 2016-11-02 ),Juventus,Lyon,1–1,Juventus Stadium,"40,356",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_218,2016-17,Group Stage,22 November 2016 ( 2016-11-22 ),Dinamo Zagreb,Lyon,0–1,Stadion Maksimir,"7,834",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_219,2016-17,Group Stage,22 November 2016 ( 2016-11-22 ),Sevilla,Juventus,1–3,Ramón Sánchez Pizjuán,"38,942",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_220,2016-17,Group Stage,7 December 2016 ( 2016-12-07 ),Lyon,Sevilla,0–0,Parc Olympique Lyonnais,"52,423",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_221,2016-17,Group Stage,7 December 2016 ( 2016-12-07 ),Juventus,Dinamo Zagreb,2–0,Juventus Stadium,"39,380",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_222,2016-17,Round of 16,21 February 2017 ( 2017-02-21 ),Manchester City,Monaco,5–3,City of Manchester Stadium,"53,351",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_223,2016-17,Round of 16,15 March 2017 ( 2017-03-15 ),Monaco,Manchester City,3–1,Stade Louis II,"15,700",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_224,2016-17,Round of 16,15 February 2017 ( 2017-02-15 ),Real Madrid,Napoli,3–1,Santiago Bernabéu,"78,000",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_225,2016-17,Round of 16,7 March 2017 ( 2017-03-07 ),Napoli,Real Madrid,1–3,Stadio San Paolo,"56,695",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_226,2016-17,Round of 16,14 February 2017 ( 2017-02-14 ),Benfica,Borussia Dortmund,1–0,Estádio da Luz,"55,124",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_227,2016-17,Round of 16,8 March 2017 ( 2017-03-08 ),Borussia Dortmund,Benfica,4–0,Westfalenstadion,"65,849",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_228,2016-17,Round of 16,15 February 2017 ( 2017-02-15 ),Bayern Munich,Arsenal,5–1,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_229,2016-17,Round of 16,7 March 2017 ( 2017-03-07 ),Arsenal,Bayern Munich,1–5,Emirates Stadium,"59,911",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_230,2016-17,Round of 16,22 February 2017 ( 2017-02-22 ),Porto,Juventus,0–2,Estádio do Dragão,"49,229",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_231,2016-17,Round of 16,14 March 2017 ( 2017-03-14 ),Juventus,Porto,1–0,Juventus Stadium,"41,161",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_232,2016-17,Round of 16,21 February 2017 ( 2017-02-21 ),Bayer Leverkusen,Atlético Madrid,2–4,BayArena,"29,300",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_233,2016-17,Round of 16,15 March 2017 ( 2017-03-15 ),Atlético Madrid,Bayer Leverkusen,0–0,Vicente Calderón,"49,133",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_234,2016-17,Round of 16,14 February 2017 ( 2017-02-14 ),Paris Saint-Germain,Barcelona,4–0,Parc des Princes,"46,484",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_235,2016-17,Round of 16,8 March 2017 ( 2017-03-08 ),Barcelona,Paris Saint-Germain,6–1,Camp Nou,"96,290",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_236,2016-17,Round of 16,22 February 2017 ( 2017-02-22 ),Sevilla,Leicester City,2–1,Ramón Sánchez Pizjuán,"38,834",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_237,2016-17,Round of 16,14 March 2017 ( 2017-03-14 ),Leicester City,Sevilla,2–0,King Power Stadium,"31,520",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_238,2016-17,Quarter-finals,12 April 2017 ( 2017-04-12 ),Atlético Madrid,Leicester City,1–0,Vicente Calderón,"51,423",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_239,2016-17,Quarter-finals,18 April 2017 ( 2017-04-18 ),Leicester City,Atlético Madrid,1–1,King Power Stadium,"31,548",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_240,2016-17,Quarter-finals,12 April 2017 ( 2017-04-12 ) [ note 2 ],Borussia Dortmund,Monaco,2–3,Westfalenstadion,"65,849",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_241,2016-17,Quarter-finals,19 April 2017 ( 2017-04-19 ),Monaco,Borussia Dortmund,3–1,Stade Louis II,"17,135",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_242,2016-17,Quarter-finals,12 April 2017 ( 2017-04-12 ),Bayern Munich,Real Madrid,1–2,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_243,2016-17,Quarter-finals,18 April 2017 ( 2017-04-18 ),Real Madrid,Bayern Munich,4–2 ( a.e.t. ),Santiago Bernabéu,"78,346",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_244,2016-17,Quarter-finals,11 April 2017 ( 2017-04-11 ),Juventus,Barcelona,3–0,Juventus Stadium,"41,092",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_245,2016-17,Quarter-finals,19 April 2017 ( 2017-04-19 ),Barcelona,Juventus,0–0,Camp Nou,"96,290",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_246,2016-17,Semi-finals,2 May 2017 ( 2017-05-02 ),Real Madrid,Atlético Madrid,3–0,Santiago Bernabéu,"77,609",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_247,2016-17,Semi-finals,10 May 2017 ( 2017-05-10 ),Atlético Madrid,Real Madrid,2–1,Vicente Calderón,"53,422",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_248,2016-17,Semi-finals,3 May 2017 ( 2017-05-03 ),Monaco,Juventus,0–2,Stade Louis II,"16,762",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_249,2016-17,Semi-finals,9 May 2017 ( 2017-05-09 ),Juventus,Monaco,2–1,Juventus Stadium,"40,244",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_250,2016-17,Final,3 June 2017 ( 2017-06-03 ),Juventus,Real Madrid,1–4,Millennium Stadium,"65,842",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2017-18_251,2017-18,Group Stage,12 September 2017 ( 2017-09-12 ),Benfica,CSKA Moscow,1–2,Estádio da Luz,"38,323",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_252,2017-18,Group Stage,12 September 2017 ( 2017-09-12 ),Manchester United,Basel,3–0,Old Trafford,"73,854",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_253,2017-18,Group Stage,27 September 2017 ( 2017-09-27 ),Basel,Benfica,5–0,St. Jakob-Park,"34,111",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_254,2017-18,Group Stage,27 September 2017 ( 2017-09-27 ),CSKA Moscow,Manchester United,1–4,VEB Arena,"29,073",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_255,2017-18,Group Stage,18 October 2017 ( 2017-10-18 ),CSKA Moscow,Basel,0–2,VEB Arena,"27,996",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_256,2017-18,Group Stage,18 October 2017 ( 2017-10-18 ),Benfica,Manchester United,0–1,Estádio da Luz,"57,684",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_257,2017-18,Group Stage,31 October 2017 ( 2017-10-31 ),Basel,CSKA Moscow,1–2,St. Jakob-Park,"33,303",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_258,2017-18,Group Stage,31 October 2017 ( 2017-10-31 ),Manchester United,Benfica,2–0,Old Trafford,"74,437",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_259,2017-18,Group Stage,22 November 2017 ( 2017-11-22 ),CSKA Moscow,Benfica,2–0,VEB Arena,"27,709",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_260,2017-18,Group Stage,22 November 2017 ( 2017-11-22 ),Basel,Manchester United,1–0,St. Jakob-Park,"36,000",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_261,2017-18,Group Stage,5 December 2017 ( 2017-12-05 ),Benfica,Basel,0–2,Estádio da Luz,"22,470",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_262,2017-18,Group Stage,5 December 2017 ( 2017-12-05 ),Manchester United,CSKA Moscow,2–1,Old Trafford,"74,669",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_263,2017-18,Group Stage,12 September 2017 ( 2017-09-12 ),Bayern Munich,Anderlecht,3–0,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_264,2017-18,Group Stage,12 September 2017 ( 2017-09-12 ),Celtic,Paris Saint-Germain,0–5,Celtic Park,"57,562",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_265,2017-18,Group Stage,27 September 2017 ( 2017-09-27 ),Paris Saint-Germain,Bayern Munich,3–0,Parc des Princes,"46,252",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_266,2017-18,Group Stage,27 September 2017 ( 2017-09-27 ),Anderlecht,Celtic,0–3,Constant Vanden Stock Stadium,"19,898",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_267,2017-18,Group Stage,18 October 2017 ( 2017-10-18 ),Anderlecht,Paris Saint-Germain,0–4,Constant Vanden Stock Stadium,"19,108",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_268,2017-18,Group Stage,18 October 2017 ( 2017-10-18 ),Bayern Munich,Celtic,3–0,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_269,2017-18,Group Stage,31 October 2017 ( 2017-10-31 ),Paris Saint-Germain,Anderlecht,5–0,Parc des Princes,"46,403",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_270,2017-18,Group Stage,31 October 2017 ( 2017-10-31 ),Celtic,Bayern Munich,1–2,Celtic Park,"58,269",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_271,2017-18,Group Stage,22 November 2017 ( 2017-11-22 ),Anderlecht,Bayern Munich,1–2,Constant Vanden Stock Stadium,"19,753",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_272,2017-18,Group Stage,22 November 2017 ( 2017-11-22 ),Paris Saint-Germain,Celtic,7–1,Parc des Princes,"46,288",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_273,2017-18,Group Stage,5 December 2017 ( 2017-12-05 ),Bayern Munich,Paris Saint-Germain,3–1,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_274,2017-18,Group Stage,5 December 2017 ( 2017-12-05 ),Celtic,Anderlecht,0–1,Celtic Park,"57,931",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_275,2017-18,Group Stage,12 September 2017 ( 2017-09-12 ),Chelsea,Qarabağ,6–0,Stamford Bridge,"41,150",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_276,2017-18,Group Stage,12 September 2017 ( 2017-09-12 ),Roma,Atlético Madrid,0–0,Stadio Olimpico,"36,064",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_277,2017-18,Group Stage,27 September 2017 ( 2017-09-27 ),Qarabağ,Roma,1–2,Olympic Stadium,"67,200",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_278,2017-18,Group Stage,27 September 2017 ( 2017-09-27 ),Atlético Madrid,Chelsea,1–2,Wanda Metropolitano,"60,643",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_279,2017-18,Group Stage,18 October 2017 ( 2017-10-18 ),Qarabağ,Atlético Madrid,0–0,Olympic Stadium,"47,923",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_280,2017-18,Group Stage,18 October 2017 ( 2017-10-18 ),Chelsea,Roma,3–3,Stamford Bridge,"41,105",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_281,2017-18,Group Stage,31 October 2017 ( 2017-10-31 ),Atlético Madrid,Qarabağ,1–1,Wanda Metropolitano,"55,893",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_282,2017-18,Group Stage,31 October 2017 ( 2017-10-31 ),Roma,Chelsea,3–0,Stadio Olimpico,"55,036",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_283,2017-18,Group Stage,22 November 2017 ( 2017-11-22 ),Qarabağ,Chelsea,0–4,Olympic Stadium,"67,100",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_284,2017-18,Group Stage,22 November 2017 ( 2017-11-22 ),Atlético Madrid,Roma,2–0,Wanda Metropolitano,"56,253",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_285,2017-18,Group Stage,5 December 2017 ( 2017-12-05 ),Chelsea,Atlético Madrid,1–1,Stamford Bridge,"40,875",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_286,2017-18,Group Stage,5 December 2017 ( 2017-12-05 ),Roma,Qarabağ,1–0,Stadio Olimpico,"34,258",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_287,2017-18,Group Stage,12 September 2017 ( 2017-09-12 ),Barcelona,Juventus,3–0,Camp Nou,"78,656",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_288,2017-18,Group Stage,12 September 2017 ( 2017-09-12 ),Olympiacos,Sporting CP,2–3,Karaiskakis Stadium,"30,168",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_289,2017-18,Group Stage,27 September 2017 ( 2017-09-27 ),Sporting CP,Barcelona,0–1,Estádio José Alvalade,"48,575",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_290,2017-18,Group Stage,27 September 2017 ( 2017-09-27 ),Juventus,Olympiacos,2–0,Juventus Stadium,"33,460",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_291,2017-18,Group Stage,18 October 2017 ( 2017-10-18 ),Juventus,Sporting CP,2–1,Juventus Stadium,"36,288",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_292,2017-18,Group Stage,18 October 2017 ( 2017-10-18 ),Barcelona,Olympiacos,3–1,Camp Nou,"55,026",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_293,2017-18,Group Stage,31 October 2017 ( 2017-10-31 ),Sporting CP,Juventus,1–1,Estádio José Alvalade,"48,442",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_294,2017-18,Group Stage,31 October 2017 ( 2017-10-31 ),Olympiacos,Barcelona,0–0,Karaiskakis Stadium,"31,600",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_295,2017-18,Group Stage,22 November 2017 ( 2017-11-22 ),Juventus,Barcelona,0–0,Juventus Stadium,"40,876",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_296,2017-18,Group Stage,22 November 2017 ( 2017-11-22 ),Sporting CP,Olympiacos,3–1,Estádio José Alvalade,"42,528",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_297,2017-18,Group Stage,5 December 2017 ( 2017-12-05 ),Barcelona,Sporting CP,2–0,Camp Nou,"48,336",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_298,2017-18,Group Stage,5 December 2017 ( 2017-12-05 ),Olympiacos,Juventus,0–2,Karaiskakis Stadium,"29,567",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_299,2017-18,Group Stage,13 September 2017 ( 2017-09-13 ),Maribor,Spartak Moscow,1–1,Ljudski vrt,"12,566",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_300,2017-18,Group Stage,13 September 2017 ( 2017-09-13 ),Liverpool,Sevilla,2–2,Anfield,"52,332",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_301,2017-18,Group Stage,26 September 2017 ( 2017-09-26 ),Sevilla,Maribor,3–0,Ramón Sánchez Pizjuán,"34,705",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_302,2017-18,Group Stage,26 September 2017 ( 2017-09-26 ),Spartak Moscow,Liverpool,1–1,Otkritie Arena,"43,376",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_303,2017-18,Group Stage,17 October 2017 ( 2017-10-17 ),Spartak Moscow,Sevilla,5–1,Otkritie Arena,"44,307",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_304,2017-18,Group Stage,17 October 2017 ( 2017-10-17 ),Maribor,Liverpool,0–7,Ljudski vrt,"12,506",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_305,2017-18,Group Stage,1 November 2017 ( 2017-11-01 ),Sevilla,Spartak Moscow,2–1,Ramón Sánchez Pizjuán,"38,002",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_306,2017-18,Group Stage,1 November 2017 ( 2017-11-01 ),Liverpool,Maribor,3–0,Anfield,"47,957",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_307,2017-18,Group Stage,21 November 2017 ( 2017-11-21 ),Spartak Moscow,Maribor,1–1,Otkritie Arena,"42,920",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_308,2017-18,Group Stage,21 November 2017 ( 2017-11-21 ),Sevilla,Liverpool,3–3,Ramón Sánchez Pizjuán,"39,495",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_309,2017-18,Group Stage,6 December 2017 ( 2017-12-06 ),Maribor,Sevilla,1–1,Ljudski vrt,"11,976",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_310,2017-18,Group Stage,6 December 2017 ( 2017-12-06 ),Liverpool,Spartak Moscow,7–0,Anfield,"48,779",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_311,2017-18,Group Stage,13 September 2017 ( 2017-09-13 ),Feyenoord,Manchester City,0–4,De Kuip,"43,500",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_312,2017-18,Group Stage,13 September 2017 ( 2017-09-13 ),Shakhtar Donetsk,Napoli,2–1,Metalist Stadium,"32,679",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_313,2017-18,Group Stage,26 September 2017 ( 2017-09-26 ),Napoli,Feyenoord,3–1,Stadio San Paolo,"22,577",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_314,2017-18,Group Stage,26 September 2017 ( 2017-09-26 ),Manchester City,Shakhtar Donetsk,2–0,City of Manchester Stadium,"45,310",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_315,2017-18,Group Stage,17 October 2017 ( 2017-10-17 ),Manchester City,Napoli,2–1,City of Manchester Stadium,"48,520",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_316,2017-18,Group Stage,17 October 2017 ( 2017-10-17 ),Feyenoord,Shakhtar Donetsk,1–2,De Kuip,"43,500",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_317,2017-18,Group Stage,1 November 2017 ( 2017-11-01 ),Napoli,Manchester City,2–4,Stadio San Paolo,"44,483",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_318,2017-18,Group Stage,1 November 2017 ( 2017-11-01 ),Shakhtar Donetsk,Feyenoord,3–1,Metalist Stadium,"24,570",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_319,2017-18,Group Stage,21 November 2017 ( 2017-11-21 ),Manchester City,Feyenoord,1–0,City of Manchester Stadium,"43,548",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_320,2017-18,Group Stage,21 November 2017 ( 2017-11-21 ),Napoli,Shakhtar Donetsk,3–0,Stadio San Paolo,"10,573",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_321,2017-18,Group Stage,6 December 2017 ( 2017-12-06 ),Feyenoord,Napoli,2–1,De Kuip,"36,500",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_322,2017-18,Group Stage,6 December 2017 ( 2017-12-06 ),Shakhtar Donetsk,Manchester City,2–1,Metalist Stadium,"33,154",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_323,2017-18,Group Stage,13 September 2017 ( 2017-09-13 ),RB Leipzig,Monaco,1–1,Red Bull Arena,"40,068",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_324,2017-18,Group Stage,13 September 2017 ( 2017-09-13 ),Porto,Beşiktaş,1–3,Estádio do Dragão,"42,429",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_325,2017-18,Group Stage,26 September 2017 ( 2017-09-26 ),Beşiktaş,RB Leipzig,2–0,Vodafone Park,"36,641",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_326,2017-18,Group Stage,26 September 2017 ( 2017-09-26 ),Monaco,Porto,0–3,Stade Louis II,"11,703",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_327,2017-18,Group Stage,17 October 2017 ( 2017-10-17 ),Monaco,Beşiktaş,1–2,Stade Louis II,"7,403",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_328,2017-18,Group Stage,17 October 2017 ( 2017-10-17 ),RB Leipzig,Porto,3–2,Red Bull Arena,"41,496",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_329,2017-18,Group Stage,1 November 2017 ( 2017-11-01 ),Beşiktaş,Monaco,1–1,Vodafone Park,"39,346",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_330,2017-18,Group Stage,1 November 2017 ( 2017-11-01 ),Porto,RB Leipzig,3–1,Estádio do Dragão,"41,616",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_331,2017-18,Group Stage,21 November 2017 ( 2017-11-21 ),Beşiktaş,Porto,1–1,Vodafone Park,"36,919",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_332,2017-18,Group Stage,21 November 2017 ( 2017-11-21 ),Monaco,RB Leipzig,1–4,Stade Louis II,"9,029",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_333,2017-18,Group Stage,6 December 2017 ( 2017-12-06 ),RB Leipzig,Beşiktaş,1–2,Red Bull Arena,"42,558",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_334,2017-18,Group Stage,6 December 2017 ( 2017-12-06 ),Porto,Monaco,5–2,Estádio do Dragão,"42,509",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_335,2017-18,Group Stage,13 September 2017 ( 2017-09-13 ),Real Madrid,APOEL,3–0,Santiago Bernabéu,"71,060",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_336,2017-18,Group Stage,13 September 2017 ( 2017-09-13 ),Tottenham Hotspur,Borussia Dortmund,3–1,Wembley Stadium,"67,343",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_337,2017-18,Group Stage,26 September 2017 ( 2017-09-26 ),Borussia Dortmund,Real Madrid,1–3,Westfalenstadion,"65,849",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_338,2017-18,Group Stage,26 September 2017 ( 2017-09-26 ),APOEL,Tottenham Hotspur,0–3,GSP Stadium,"16,324",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_339,2017-18,Group Stage,17 October 2017 ( 2017-10-17 ),APOEL,Borussia Dortmund,1–1,GSP Stadium,"15,604",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_340,2017-18,Group Stage,17 October 2017 ( 2017-10-17 ),Real Madrid,Tottenham Hotspur,1–1,Santiago Bernabéu,"76,589",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_341,2017-18,Group Stage,1 November 2017 ( 2017-11-01 ),Borussia Dortmund,APOEL,1–1,Westfalenstadion,"64,500",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_342,2017-18,Group Stage,1 November 2017 ( 2017-11-01 ),Tottenham Hotspur,Real Madrid,3–1,Wembley Stadium,"83,782",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_343,2017-18,Group Stage,21 November 2017 ( 2017-11-21 ),APOEL,Real Madrid,0–6,GSP Stadium,"19,705",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_344,2017-18,Group Stage,21 November 2017 ( 2017-11-21 ),Borussia Dortmund,Tottenham Hotspur,1–2,Westfalenstadion,"65,849",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_345,2017-18,Group Stage,6 December 2017 ( 2017-12-06 ),Real Madrid,Borussia Dortmund,3–2,Santiago Bernabéu,"73,323",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_346,2017-18,Group Stage,6 December 2017 ( 2017-12-06 ),Tottenham Hotspur,APOEL,3–0,Wembley Stadium,"42,679",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_347,2017-18,Round of 16,13 February 2018 ( 2018-02-13 ),Juventus,Tottenham Hotspur,2–2,Juventus Stadium,"41,232",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_348,2017-18,Round of 16,7 March 2018 ( 2018-03-07 ),Tottenham Hotspur,Juventus,1–2,Wembley Stadium,"84,010",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_349,2017-18,Round of 16,13 February 2018 ( 2018-02-13 ),Basel,Manchester City,0–4,St. Jakob-Park,"36,000",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_350,2017-18,Round of 16,7 March 2018 ( 2018-03-07 ),Manchester City,Basel,1–2,City of Manchester Stadium,"49,411",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_351,2017-18,Round of 16,14 February 2018 ( 2018-02-14 ),Porto,Liverpool,0–5,Estádio do Dragão,"47,718",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_352,2017-18,Round of 16,6 March 2018 ( 2018-03-06 ),Liverpool,Porto,0–0,Anfield,"48,768",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_353,2017-18,Round of 16,21 February 2018 ( 2018-02-21 ),Sevilla,Manchester United,0–0,Ramón Sánchez Pizjuán,"39,725",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_354,2017-18,Round of 16,13 March 2018 ( 2018-03-13 ),Manchester United,Sevilla,1–2,Old Trafford,"74,909",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_355,2017-18,Round of 16,14 February 2018 ( 2018-02-14 ),Real Madrid,Paris Saint-Germain,3–1,Santiago Bernabéu,"78,158",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_356,2017-18,Round of 16,6 March 2018 ( 2018-03-06 ),Paris Saint-Germain,Real Madrid,1–2,Parc des Princes,"46,585",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_357,2017-18,Round of 16,21 February 2018 ( 2018-02-21 ),Shakhtar Donetsk,Roma,2–1,Metalist Stadium,"35,124",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_358,2017-18,Round of 16,13 March 2018 ( 2018-03-13 ),Roma,Shakhtar Donetsk,1–0,Stadio Olimpico,"47,693",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_359,2017-18,Round of 16,20 February 2018 ( 2018-02-20 ),Chelsea,Barcelona,1–1,Stamford Bridge,"37,741",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_360,2017-18,Round of 16,14 March 2018 ( 2018-03-14 ),Barcelona,Chelsea,3–0,Camp Nou,"97,183",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_361,2017-18,Round of 16,20 February 2018 ( 2018-02-20 ),Bayern Munich,Beşiktaş,5–0,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_362,2017-18,Round of 16,14 March 2018 ( 2018-03-14 ),Beşiktaş,Bayern Munich,1–3,Vodafone Park,"36,885",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_363,2017-18,Quarter-finals,4 April 2018 ( 2018-04-04 ),Barcelona,Roma,4–1,Camp Nou,"90,106",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_364,2017-18,Quarter-finals,10 April 2018 ( 2018-04-10 ),Roma,Barcelona,3–0,Stadio Olimpico,"56,580",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_365,2017-18,Quarter-finals,3 April 2018 ( 2018-04-03 ),Sevilla,Bayern Munich,1–2,Ramón Sánchez Pizjuán,"40,635",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_366,2017-18,Quarter-finals,11 April 2018 ( 2018-04-11 ),Bayern Munich,Sevilla,0–0,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_367,2017-18,Quarter-finals,3 April 2018 ( 2018-04-03 ),Juventus,Real Madrid,0–3,Juventus Stadium,"40,849",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_368,2017-18,Quarter-finals,11 April 2018 ( 2018-04-11 ),Real Madrid,Juventus,1–3,Santiago Bernabéu,"75,796",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_369,2017-18,Quarter-finals,4 April 2018 ( 2018-04-04 ),Liverpool,Manchester City,3–0,Anfield,"50,685",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_370,2017-18,Quarter-finals,10 April 2018 ( 2018-04-10 ),Manchester City,Liverpool,1–2,City of Manchester Stadium,"53,461",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_371,2017-18,Semi-finals,25 April 2018 ( 2018-04-25 ),Bayern Munich,Real Madrid,1–2,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_372,2017-18,Semi-finals,1 May 2018 ( 2018-05-01 ),Real Madrid,Bayern Munich,2–2,Santiago Bernabéu,"77,459",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_373,2017-18,Semi-finals,24 April 2018 ( 2018-04-24 ),Liverpool,Roma,5–2,Anfield,"51,236",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_374,2017-18,Semi-finals,2 May 2018 ( 2018-05-02 ),Roma,Liverpool,4–2,Stadio Olimpico,"61,889",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_375,2017-18,Final,26 May 2018 ( 2018-05-26 ),Real Madrid,Liverpool,3–1,NSC Olimpiyskiy Stadium,"61,561",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase

@@ -1,0 +1,1129 @@
+match_id,season,scoring_team,team_side,player_name,minute,is_penalty,is_own_goal
+UCL_2015-16_001,2015-16,Paris Saint-Germain,home,Di María,4,False,False
+UCL_2015-16_001,2015-16,Paris Saint-Germain,home,Cavani,61,False,False
+UCL_2015-16_002,2015-16,Real Madrid,home,Benzema,30,False,False
+UCL_2015-16_002,2015-16,Real Madrid,home,Ronaldo,55,True,False
+UCL_2015-16_002,2015-16,Real Madrid,home,Ronaldo,63,True,False
+UCL_2015-16_002,2015-16,Real Madrid,home,Ronaldo,81,False,False
+UCL_2015-16_003,2015-16,Paris Saint-Germain,away,Aurier,7,False,False
+UCL_2015-16_003,2015-16,Paris Saint-Germain,away,David Luiz,23,False,False
+UCL_2015-16_003,2015-16,Paris Saint-Germain,away,Srna,90,False,True
+UCL_2015-16_004,2015-16,Real Madrid,away,Ronaldo,29,False,False
+UCL_2015-16_004,2015-16,Real Madrid,away,Ronaldo,90,False,False
+UCL_2015-16_005,2015-16,Malmö FF,home,Rosenberg,17,False,False
+UCL_2015-16_007,2015-16,Shakhtar Donetsk,home,Hladkyy,29,False,False
+UCL_2015-16_007,2015-16,Shakhtar Donetsk,home,Srna,48,True,False
+UCL_2015-16_007,2015-16,Shakhtar Donetsk,home,Eduardo,55,False,False
+UCL_2015-16_007,2015-16,Shakhtar Donetsk,home,Teixeira,73,False,False
+UCL_2015-16_008,2015-16,Real Madrid,home,Nacho,35,False,False
+UCL_2015-16_009,2015-16,Paris Saint-Germain,away,Rabiot,3,False,False
+UCL_2015-16_009,2015-16,Paris Saint-Germain,away,Di María,14,False,False
+UCL_2015-16_009,2015-16,Paris Saint-Germain,away,Di María,68,False,False
+UCL_2015-16_009,2015-16,Paris Saint-Germain,away,Ibrahimović,50,False,False
+UCL_2015-16_009,2015-16,Paris Saint-Germain,away,Lucas,82,False,False
+UCL_2015-16_010,2015-16,Shakhtar Donetsk,home,Teixeira,77,True,False
+UCL_2015-16_010,2015-16,Shakhtar Donetsk,home,Teixeira,88,False,False
+UCL_2015-16_010,2015-16,Shakhtar Donetsk,home,Dentinho,83,False,False
+UCL_2015-16_010,2015-16,Real Madrid,away,Ronaldo,18,False,False
+UCL_2015-16_010,2015-16,Real Madrid,away,Ronaldo,70,False,False
+UCL_2015-16_010,2015-16,Real Madrid,away,Modrić,50,False,False
+UCL_2015-16_010,2015-16,Real Madrid,away,Carvajal,52,False,False
+UCL_2015-16_011,2015-16,Paris Saint-Germain,home,Lucas,57,False,False
+UCL_2015-16_011,2015-16,Paris Saint-Germain,home,Ibrahimović,86,False,False
+UCL_2015-16_012,2015-16,Real Madrid,home,Benzema,12,False,False
+UCL_2015-16_012,2015-16,Real Madrid,home,Benzema,24,False,False
+UCL_2015-16_012,2015-16,Real Madrid,home,Benzema,74,False,False
+UCL_2015-16_012,2015-16,Real Madrid,home,Ronaldo,39,False,False
+UCL_2015-16_012,2015-16,Real Madrid,home,Ronaldo,47,False,False
+UCL_2015-16_012,2015-16,Real Madrid,home,Ronaldo,50,False,False
+UCL_2015-16_012,2015-16,Real Madrid,home,Ronaldo,59,False,False
+UCL_2015-16_012,2015-16,Real Madrid,home,Kovačić,70,False,False
+UCL_2015-16_013,2015-16,VfL Wolfsburg,home,Draxler,40,False,False
+UCL_2015-16_014,2015-16,PSV Eindhoven,home,Moreno,45+2,False,False
+UCL_2015-16_014,2015-16,PSV Eindhoven,home,Narsingh,57,False,False
+UCL_2015-16_014,2015-16,Manchester United,away,Depay,41,False,False
+UCL_2015-16_015,2015-16,Manchester United,home,Mata,34,True,False
+UCL_2015-16_015,2015-16,Manchester United,home,Smalling,53,False,False
+UCL_2015-16_015,2015-16,VfL Wolfsburg,away,Caligiuri,4,False,False
+UCL_2015-16_016,2015-16,CSKA Moscow,home,Musa,7,False,False
+UCL_2015-16_016,2015-16,CSKA Moscow,home,Doumbia,21,False,False
+UCL_2015-16_016,2015-16,CSKA Moscow,home,Doumbia,36,True,False
+UCL_2015-16_016,2015-16,PSV Eindhoven,away,Lestienne,60,False,False
+UCL_2015-16_016,2015-16,PSV Eindhoven,away,Lestienne,68,False,False
+UCL_2015-16_017,2015-16,CSKA Moscow,home,Doumbia,15,False,False
+UCL_2015-16_017,2015-16,Manchester United,away,Martial,65,False,False
+UCL_2015-16_018,2015-16,VfL Wolfsburg,home,Dost,46,False,False
+UCL_2015-16_018,2015-16,VfL Wolfsburg,home,Kruse,57,False,False
+UCL_2015-16_019,2015-16,Manchester United,home,Rooney,79,False,False
+UCL_2015-16_020,2015-16,PSV Eindhoven,home,Locadia,55,False,False
+UCL_2015-16_020,2015-16,PSV Eindhoven,home,De Jong,86,False,False
+UCL_2015-16_021,2015-16,VfL Wolfsburg,away,Akinfeev,67,False,True
+UCL_2015-16_021,2015-16,VfL Wolfsburg,away,Schürrle,88,False,False
+UCL_2015-16_023,2015-16,VfL Wolfsburg,home,Naldo,13,False,False
+UCL_2015-16_023,2015-16,VfL Wolfsburg,home,Naldo,84,False,False
+UCL_2015-16_023,2015-16,VfL Wolfsburg,home,Vieirinha,29,False,False
+UCL_2015-16_023,2015-16,Manchester United,away,Martial,10,False,False
+UCL_2015-16_023,2015-16,Manchester United,away,Guilavogui,82,False,True
+UCL_2015-16_024,2015-16,PSV Eindhoven,home,De Jong,78,False,False
+UCL_2015-16_024,2015-16,PSV Eindhoven,home,Pröpper,86,False,False
+UCL_2015-16_024,2015-16,CSKA Moscow,away,Ignashevich,76,True,False
+UCL_2015-16_025,2015-16,Atlético Madrid,away,Griezmann,18,False,False
+UCL_2015-16_025,2015-16,Atlético Madrid,away,Griezmann,25,False,False
+UCL_2015-16_026,2015-16,Benfica,home,Gaitán,51,False,False
+UCL_2015-16_026,2015-16,Benfica,home,Mitroglou,62,False,False
+UCL_2015-16_027,2015-16,Astana,home,Balta,77,False,True
+UCL_2015-16_027,2015-16,Astana,home,Carole,89,False,True
+UCL_2015-16_027,2015-16,Galatasaray,away,Kısa,31,False,False
+UCL_2015-16_027,2015-16,Galatasaray,away,Erić,86,False,True
+UCL_2015-16_028,2015-16,Atlético Madrid,home,Correa,23,False,False
+UCL_2015-16_028,2015-16,Benfica,away,Gaitán,36,False,False
+UCL_2015-16_028,2015-16,Benfica,away,Guedes,51,False,False
+UCL_2015-16_029,2015-16,Atlético Madrid,home,Saúl,23,False,False
+UCL_2015-16_029,2015-16,Atlético Madrid,home,Martínez,29,False,False
+UCL_2015-16_029,2015-16,Atlético Madrid,home,Ó. Torres,63,False,False
+UCL_2015-16_029,2015-16,Atlético Madrid,home,Dedechko,89,False,True
+UCL_2015-16_030,2015-16,Galatasaray,home,İnan,19,True,False
+UCL_2015-16_030,2015-16,Galatasaray,home,Podolski,33,False,False
+UCL_2015-16_030,2015-16,Benfica,away,Gaitán,2,False,False
+UCL_2015-16_032,2015-16,Benfica,home,Jonas,52,False,False
+UCL_2015-16_032,2015-16,Benfica,home,Luisão,67,False,False
+UCL_2015-16_032,2015-16,Galatasaray,away,Podolski,58,False,False
+UCL_2015-16_033,2015-16,Astana,home,Twumasi,19,False,False
+UCL_2015-16_033,2015-16,Astana,home,Aničić,31,False,False
+UCL_2015-16_033,2015-16,Benfica,away,Jiménez,40,False,False
+UCL_2015-16_033,2015-16,Benfica,away,Jiménez,72,False,False
+UCL_2015-16_034,2015-16,Atlético Madrid,home,Griezmann,13,False,False
+UCL_2015-16_034,2015-16,Atlético Madrid,home,Griezmann,65,False,False
+UCL_2015-16_035,2015-16,Galatasaray,home,İnan,64,False,False
+UCL_2015-16_035,2015-16,Astana,away,Twumasi,62,False,False
+UCL_2015-16_036,2015-16,Benfica,home,Mitroglou,75,False,False
+UCL_2015-16_036,2015-16,Atlético Madrid,away,Saúl,33,False,False
+UCL_2015-16_036,2015-16,Atlético Madrid,away,Vietto,55,False,False
+UCL_2015-16_037,2015-16,Manchester City,home,Chiellini,57,False,True
+UCL_2015-16_037,2015-16,Juventus,away,Mandžukić,70,False,False
+UCL_2015-16_037,2015-16,Juventus,away,Morata,81,False,False
+UCL_2015-16_038,2015-16,Sevilla,home,Gameiro,47,True,False
+UCL_2015-16_038,2015-16,Sevilla,home,Banega,66,True,False
+UCL_2015-16_038,2015-16,Sevilla,home,Konoplyanka,84,False,False
+UCL_2015-16_039,2015-16,Borussia Mönchengladbach,home,Stindl,54,False,False
+UCL_2015-16_039,2015-16,Manchester City,away,Demichelis,65,False,False
+UCL_2015-16_039,2015-16,Manchester City,away,Agüero,90,True,False
+UCL_2015-16_040,2015-16,Juventus,home,Morata,41,False,False
+UCL_2015-16_040,2015-16,Juventus,home,Zaza,87,False,False
+UCL_2015-16_042,2015-16,Manchester City,home,Rami,36,False,True
+UCL_2015-16_042,2015-16,Manchester City,home,De Bruyne,90+1,False,False
+UCL_2015-16_042,2015-16,Sevilla,away,Konoplyanka,30,False,False
+UCL_2015-16_043,2015-16,Borussia Mönchengladbach,home,Johnson,18,False,False
+UCL_2015-16_043,2015-16,Juventus,away,Lichtsteiner,44,False,False
+UCL_2015-16_044,2015-16,Sevilla,home,Trémoulinas,25,False,False
+UCL_2015-16_044,2015-16,Manchester City,away,Sterling,8,False,False
+UCL_2015-16_044,2015-16,Manchester City,away,Fernandinho,11,False,False
+UCL_2015-16_044,2015-16,Manchester City,away,Bony,36,False,False
+UCL_2015-16_045,2015-16,Juventus,home,Mandžukić,18,False,False
+UCL_2015-16_046,2015-16,Borussia Mönchengladbach,home,Stindl,29,False,False
+UCL_2015-16_046,2015-16,Borussia Mönchengladbach,home,Stindl,83,False,False
+UCL_2015-16_046,2015-16,Borussia Mönchengladbach,home,Johnson,68,False,False
+UCL_2015-16_046,2015-16,Borussia Mönchengladbach,home,Raffael,78,False,False
+UCL_2015-16_046,2015-16,Sevilla,away,Vitolo,82,False,False
+UCL_2015-16_046,2015-16,Sevilla,away,Banega,90+1,True,False
+UCL_2015-16_047,2015-16,Manchester City,home,Silva,16,False,False
+UCL_2015-16_047,2015-16,Manchester City,home,Sterling,80,False,False
+UCL_2015-16_047,2015-16,Manchester City,home,Sterling,81,False,False
+UCL_2015-16_047,2015-16,Manchester City,home,Bony,85,False,False
+UCL_2015-16_047,2015-16,Borussia Mönchengladbach,away,Korb,19,False,False
+UCL_2015-16_047,2015-16,Borussia Mönchengladbach,away,Raffael,42,False,False
+UCL_2015-16_048,2015-16,Sevilla,home,Llorente,65,False,False
+UCL_2015-16_049,2015-16,Bayer Leverkusen,home,Mehmedi,4,False,False
+UCL_2015-16_049,2015-16,Bayer Leverkusen,home,Çalhanoğlu,47,False,False
+UCL_2015-16_049,2015-16,Bayer Leverkusen,home,Çalhanoğlu,76,True,False
+UCL_2015-16_049,2015-16,Bayer Leverkusen,home,Hernández,59,False,False
+UCL_2015-16_049,2015-16,BATE Borisov,away,Milunović,13,False,False
+UCL_2015-16_050,2015-16,Roma,home,Florenzi,31,False,False
+UCL_2015-16_050,2015-16,Barcelona,away,Suárez,21,False,False
+UCL_2015-16_051,2015-16,Barcelona,home,Roberto,80,False,False
+UCL_2015-16_051,2015-16,Barcelona,home,Suárez,82,False,False
+UCL_2015-16_051,2015-16,Bayer Leverkusen,away,Papadopoulos,22,False,False
+UCL_2015-16_052,2015-16,BATE Borisov,home,Stasevich,8,False,False
+UCL_2015-16_052,2015-16,BATE Borisov,home,Mladenović,12,False,False
+UCL_2015-16_052,2015-16,BATE Borisov,home,Mladenović,30,False,False
+UCL_2015-16_052,2015-16,Roma,away,Gervinho,66,False,False
+UCL_2015-16_052,2015-16,Roma,away,Torosidis,82,False,False
+UCL_2015-16_053,2015-16,Barcelona,away,Rakitić,48,False,False
+UCL_2015-16_053,2015-16,Barcelona,away,Rakitić,64,False,False
+UCL_2015-16_054,2015-16,Bayer Leverkusen,home,Hernández,4,True,False
+UCL_2015-16_054,2015-16,Bayer Leverkusen,home,Hernández,19,False,False
+UCL_2015-16_054,2015-16,Bayer Leverkusen,home,Kampl,84,False,False
+UCL_2015-16_054,2015-16,Bayer Leverkusen,home,Mehmedi,86,False,False
+UCL_2015-16_054,2015-16,Roma,away,De Rossi,29,False,False
+UCL_2015-16_054,2015-16,Roma,away,De Rossi,38,False,False
+UCL_2015-16_054,2015-16,Roma,away,Pjanić,54,False,False
+UCL_2015-16_054,2015-16,Roma,away,Falque,73,False,False
+UCL_2015-16_055,2015-16,Barcelona,home,Neymar,30,True,False
+UCL_2015-16_055,2015-16,Barcelona,home,Neymar,83,False,False
+UCL_2015-16_055,2015-16,Barcelona,home,Suárez,60,False,False
+UCL_2015-16_056,2015-16,Roma,home,Salah,2,False,False
+UCL_2015-16_056,2015-16,Roma,home,Džeko,29,False,False
+UCL_2015-16_056,2015-16,Roma,home,Pjanić,80,True,False
+UCL_2015-16_056,2015-16,Bayer Leverkusen,away,Mehmedi,46,False,False
+UCL_2015-16_056,2015-16,Bayer Leverkusen,away,Hernández,51,False,False
+UCL_2015-16_057,2015-16,BATE Borisov,home,Gordeichuk,2,False,False
+UCL_2015-16_057,2015-16,Bayer Leverkusen,away,Mehmedi,68,False,False
+UCL_2015-16_058,2015-16,Barcelona,home,Suárez,15,False,False
+UCL_2015-16_058,2015-16,Barcelona,home,Suárez,44,False,False
+UCL_2015-16_058,2015-16,Barcelona,home,Messi,18,False,False
+UCL_2015-16_058,2015-16,Barcelona,home,Messi,60,False,False
+UCL_2015-16_058,2015-16,Barcelona,home,Piqué,56,False,False
+UCL_2015-16_058,2015-16,Barcelona,home,Adriano,77,False,False
+UCL_2015-16_058,2015-16,Roma,away,Džeko,90+1,False,False
+UCL_2015-16_059,2015-16,Bayer Leverkusen,home,Hernández,23,False,False
+UCL_2015-16_059,2015-16,Barcelona,away,Messi,20,False,False
+UCL_2015-16_061,2015-16,Dinamo Zagreb,home,Pivarić,24,False,False
+UCL_2015-16_061,2015-16,Dinamo Zagreb,home,Fernandes,58,False,False
+UCL_2015-16_061,2015-16,Arsenal,away,Walcott,79,False,False
+UCL_2015-16_062,2015-16,Bayern Munich,away,Müller,52,False,False
+UCL_2015-16_062,2015-16,Bayern Munich,away,Müller,90+2,True,False
+UCL_2015-16_062,2015-16,Bayern Munich,away,Götze,89,False,False
+UCL_2015-16_063,2015-16,Bayern Munich,home,Douglas Costa,13,False,False
+UCL_2015-16_063,2015-16,Bayern Munich,home,Lewandowski,21,False,False
+UCL_2015-16_063,2015-16,Bayern Munich,home,Lewandowski,28,False,False
+UCL_2015-16_063,2015-16,Bayern Munich,home,Lewandowski,55,False,False
+UCL_2015-16_063,2015-16,Bayern Munich,home,Götze,25,False,False
+UCL_2015-16_064,2015-16,Arsenal,home,Walcott,35,False,False
+UCL_2015-16_064,2015-16,Arsenal,home,Sánchez,65,False,False
+UCL_2015-16_064,2015-16,Olympiacos,away,Pardo,33,False,False
+UCL_2015-16_064,2015-16,Olympiacos,away,Ospina,40,False,True
+UCL_2015-16_064,2015-16,Olympiacos,away,Finnbogason,66,False,False
+UCL_2015-16_065,2015-16,Arsenal,home,Giroud,77,False,False
+UCL_2015-16_065,2015-16,Arsenal,home,Özil,90+4,False,False
+UCL_2015-16_066,2015-16,Olympiacos,away,Ideye,79,False,False
+UCL_2015-16_067,2015-16,Bayern Munich,home,Lewandowski,10,False,False
+UCL_2015-16_067,2015-16,Bayern Munich,home,Müller,29,False,False
+UCL_2015-16_067,2015-16,Bayern Munich,home,Müller,89,False,False
+UCL_2015-16_067,2015-16,Bayern Munich,home,Alaba,44,False,False
+UCL_2015-16_067,2015-16,Bayern Munich,home,Robben,55,False,False
+UCL_2015-16_067,2015-16,Arsenal,away,Giroud,69,False,False
+UCL_2015-16_068,2015-16,Olympiacos,home,Pardo,65,False,False
+UCL_2015-16_068,2015-16,Olympiacos,home,Pardo,90,False,False
+UCL_2015-16_068,2015-16,Dinamo Zagreb,away,Hodžić,21,False,False
+UCL_2015-16_069,2015-16,Arsenal,home,Özil,29,False,False
+UCL_2015-16_069,2015-16,Arsenal,home,Sánchez,33,False,False
+UCL_2015-16_069,2015-16,Arsenal,home,Sánchez,69,False,False
+UCL_2015-16_070,2015-16,Bayern Munich,home,Douglas Costa,8,False,False
+UCL_2015-16_070,2015-16,Bayern Munich,home,Lewandowski,16,False,False
+UCL_2015-16_070,2015-16,Bayern Munich,home,Müller,20,False,False
+UCL_2015-16_070,2015-16,Bayern Munich,home,Coman,69,False,False
+UCL_2015-16_071,2015-16,Bayern Munich,away,Lewandowski,61,False,False
+UCL_2015-16_071,2015-16,Bayern Munich,away,Lewandowski,64,False,False
+UCL_2015-16_072,2015-16,Arsenal,away,Giroud,29,False,False
+UCL_2015-16_072,2015-16,Arsenal,away,Giroud,49,False,False
+UCL_2015-16_072,2015-16,Arsenal,away,Giroud,67,True,False
+UCL_2015-16_073,2015-16,Dynamo Kyiv,home,Husyev,20,False,False
+UCL_2015-16_073,2015-16,Dynamo Kyiv,home,Buyalskyi,89,False,False
+UCL_2015-16_073,2015-16,Porto,away,Aboubakar,23,False,False
+UCL_2015-16_073,2015-16,Porto,away,Aboubakar,81,False,False
+UCL_2015-16_074,2015-16,Chelsea,home,Willian,15,False,False
+UCL_2015-16_074,2015-16,Chelsea,home,Oscar,45+4,True,False
+UCL_2015-16_074,2015-16,Chelsea,home,Costa,58,False,False
+UCL_2015-16_074,2015-16,Chelsea,home,Fàbregas,78,False,False
+UCL_2015-16_075,2015-16,Dynamo Kyiv,away,Yarmolenko,4,False,False
+UCL_2015-16_075,2015-16,Dynamo Kyiv,away,Moraes,50,False,False
+UCL_2015-16_076,2015-16,Porto,home,André,39,False,False
+UCL_2015-16_076,2015-16,Porto,home,Maicon,52,False,False
+UCL_2015-16_076,2015-16,Chelsea,away,Willian,45+2,False,False
+UCL_2015-16_077,2015-16,Porto,home,Aboubakar,37,False,False
+UCL_2015-16_077,2015-16,Porto,home,Brahimi,41,False,False
+UCL_2015-16_079,2015-16,Maccabi Tel Aviv,home,Zahavi,75,True,False
+UCL_2015-16_079,2015-16,Porto,away,Tello,19,False,False
+UCL_2015-16_079,2015-16,Porto,away,André,49,False,False
+UCL_2015-16_079,2015-16,Porto,away,Layún,72,False,False
+UCL_2015-16_080,2015-16,Chelsea,home,Dragović,34,False,True
+UCL_2015-16_080,2015-16,Chelsea,home,Willian,83,False,False
+UCL_2015-16_080,2015-16,Dynamo Kyiv,away,Dragović,78,False,False
+UCL_2015-16_081,2015-16,Dynamo Kyiv,away,Yarmolenko,35,True,False
+UCL_2015-16_081,2015-16,Dynamo Kyiv,away,González,64,False,False
+UCL_2015-16_082,2015-16,Chelsea,away,Cahill,20,False,False
+UCL_2015-16_082,2015-16,Chelsea,away,Willian,73,False,False
+UCL_2015-16_082,2015-16,Chelsea,away,Oscar,77,False,False
+UCL_2015-16_082,2015-16,Chelsea,away,Zouma,90+1,False,False
+UCL_2015-16_083,2015-16,Dynamo Kyiv,home,Harmash,16,False,False
+UCL_2015-16_084,2015-16,Chelsea,home,Marcano,12,False,True
+UCL_2015-16_084,2015-16,Chelsea,home,Willian,52,False,False
+UCL_2015-16_085,2015-16,Valencia,home,Cancelo,55,False,False
+UCL_2015-16_085,2015-16,Valencia,home,Gomes,73,False,False
+UCL_2015-16_085,2015-16,Zenit Saint Petersburg,away,Hulk,9,False,False
+UCL_2015-16_085,2015-16,Zenit Saint Petersburg,away,Hulk,44,False,False
+UCL_2015-16_085,2015-16,Zenit Saint Petersburg,away,Witsel,76,False,False
+UCL_2015-16_086,2015-16,Gent,home,Milićević,68,False,False
+UCL_2015-16_086,2015-16,Lyon,away,Jallet,58,False,False
+UCL_2015-16_087,2015-16,Valencia,away,Feghouli,42,False,False
+UCL_2015-16_088,2015-16,Zenit Saint Petersburg,home,Dzyuba,35,False,False
+UCL_2015-16_088,2015-16,Zenit Saint Petersburg,home,Shatov,67,False,False
+UCL_2015-16_088,2015-16,Gent,away,Matton,56,False,False
+UCL_2015-16_089,2015-16,Zenit Saint Petersburg,home,Dzyuba,3,False,False
+UCL_2015-16_089,2015-16,Zenit Saint Petersburg,home,Hulk,56,False,False
+UCL_2015-16_089,2015-16,Zenit Saint Petersburg,home,Danny,82,False,False
+UCL_2015-16_089,2015-16,Lyon,away,Lacazette,49,False,False
+UCL_2015-16_090,2015-16,Valencia,home,Feghouli,15,False,False
+UCL_2015-16_090,2015-16,Valencia,home,Mitrović,72,False,True
+UCL_2015-16_090,2015-16,Gent,away,Foket,40,False,False
+UCL_2015-16_091,2015-16,Zenit Saint Petersburg,away,Dzyuba,25,False,False
+UCL_2015-16_091,2015-16,Zenit Saint Petersburg,away,Dzyuba,57,False,False
+UCL_2015-16_092,2015-16,Gent,home,Kums,49,True,False
+UCL_2015-16_093,2015-16,Zenit Saint Petersburg,home,Shatov,15,False,False
+UCL_2015-16_093,2015-16,Zenit Saint Petersburg,home,Dzyuba,74,False,False
+UCL_2015-16_094,2015-16,Lyon,home,Ferri,7,False,False
+UCL_2015-16_094,2015-16,Gent,away,Milićević,32,False,False
+UCL_2015-16_094,2015-16,Gent,away,Coulibaly,90+5,False,False
+UCL_2015-16_095,2015-16,Lyon,away,Cornet,37,False,False
+UCL_2015-16_095,2015-16,Lyon,away,Lacazette,76,False,False
+UCL_2015-16_096,2015-16,Gent,home,Depoitre,18,False,False
+UCL_2015-16_096,2015-16,Gent,home,Milićević,78,False,False
+UCL_2015-16_096,2015-16,Zenit Saint Petersburg,away,Dzyuba,65,False,False
+UCL_2015-16_097,2015-16,Gent,home,Kums,80,False,False
+UCL_2015-16_097,2015-16,Gent,home,Coulibaly,89,False,False
+UCL_2015-16_097,2015-16,VfL Wolfsburg,away,Draxler,44,False,False
+UCL_2015-16_097,2015-16,VfL Wolfsburg,away,Draxler,54,False,False
+UCL_2015-16_097,2015-16,VfL Wolfsburg,away,Kruse,60,False,False
+UCL_2015-16_098,2015-16,VfL Wolfsburg,home,Schürrle,74,False,False
+UCL_2015-16_099,2015-16,Real Madrid,away,Ronaldo,57,False,False
+UCL_2015-16_099,2015-16,Real Madrid,away,Jesé,86,False,False
+UCL_2015-16_100,2015-16,Real Madrid,home,Ronaldo,64,False,False
+UCL_2015-16_100,2015-16,Real Madrid,home,Rodríguez,68,False,False
+UCL_2015-16_101,2015-16,Paris Saint-Germain,home,Ibrahimović,39,False,False
+UCL_2015-16_101,2015-16,Paris Saint-Germain,home,Cavani,78,False,False
+UCL_2015-16_101,2015-16,Chelsea,away,Mikel,45+1,False,False
+UCL_2015-16_102,2015-16,Chelsea,home,Costa,27,False,False
+UCL_2015-16_102,2015-16,Paris Saint-Germain,away,Rabiot,16,False,False
+UCL_2015-16_102,2015-16,Paris Saint-Germain,away,Ibrahimović,67,False,False
+UCL_2015-16_103,2015-16,Barcelona,away,Messi,71,False,False
+UCL_2015-16_103,2015-16,Barcelona,away,Messi,83,True,False
+UCL_2015-16_104,2015-16,Barcelona,home,Neymar,18,False,False
+UCL_2015-16_104,2015-16,Barcelona,home,Suárez,65,False,False
+UCL_2015-16_104,2015-16,Barcelona,home,Messi,88,False,False
+UCL_2015-16_104,2015-16,Arsenal,away,Elneny,51,False,False
+UCL_2015-16_105,2015-16,Juventus,home,Dybala,63,False,False
+UCL_2015-16_105,2015-16,Juventus,home,Sturaro,76,False,False
+UCL_2015-16_105,2015-16,Bayern Munich,away,Müller,43,False,False
+UCL_2015-16_105,2015-16,Bayern Munich,away,Robben,55,False,False
+UCL_2015-16_106,2015-16,Bayern Munich,home,Lewandowski,73,False,False
+UCL_2015-16_106,2015-16,Bayern Munich,home,Müller,90+1,False,False
+UCL_2015-16_106,2015-16,Bayern Munich,home,Thiago,108,False,False
+UCL_2015-16_106,2015-16,Bayern Munich,home,Coman,110,False,False
+UCL_2015-16_106,2015-16,Juventus,away,Pogba,5,False,False
+UCL_2015-16_106,2015-16,Juventus,away,Cuadrado,28,False,False
+UCL_2015-16_109,2015-16,Benfica,home,Jonas,90+1,False,False
+UCL_2015-16_110,2015-16,Zenit Saint Petersburg,home,Hulk,69,False,False
+UCL_2015-16_110,2015-16,Benfica,away,Gaitán,85,False,False
+UCL_2015-16_110,2015-16,Benfica,away,Talisca,90+6,False,False
+UCL_2015-16_111,2015-16,Dynamo Kyiv,home,Buyalskyi,59,False,False
+UCL_2015-16_111,2015-16,Manchester City,away,Agüero,15,False,False
+UCL_2015-16_111,2015-16,Manchester City,away,Silva,40,False,False
+UCL_2015-16_111,2015-16,Manchester City,away,Touré,90,False,False
+UCL_2015-16_113,2015-16,VfL Wolfsburg,home,Rodriguez,18,True,False
+UCL_2015-16_113,2015-16,VfL Wolfsburg,home,Arnold,25,False,False
+UCL_2015-16_114,2015-16,Real Madrid,home,Ronaldo,15,False,False
+UCL_2015-16_114,2015-16,Real Madrid,home,Ronaldo,17,False,False
+UCL_2015-16_114,2015-16,Real Madrid,home,Ronaldo,77,False,False
+UCL_2015-16_115,2015-16,Bayern Munich,home,Vidal,2,False,False
+UCL_2015-16_116,2015-16,Benfica,home,Jiménez,27,False,False
+UCL_2015-16_116,2015-16,Benfica,home,Talisca,76,False,False
+UCL_2015-16_116,2015-16,Bayern Munich,away,Vidal,38,False,False
+UCL_2015-16_116,2015-16,Bayern Munich,away,Müller,52,False,False
+UCL_2015-16_117,2015-16,Barcelona,home,Suárez,63,False,False
+UCL_2015-16_117,2015-16,Barcelona,home,Suárez,74,False,False
+UCL_2015-16_117,2015-16,Atlético Madrid,away,F. Torres,25,False,False
+UCL_2015-16_118,2015-16,Atlético Madrid,home,Griezmann,36,False,False
+UCL_2015-16_118,2015-16,Atlético Madrid,home,Griezmann,88,True,False
+UCL_2015-16_119,2015-16,Paris Saint-Germain,home,Ibrahimović,41,False,False
+UCL_2015-16_119,2015-16,Paris Saint-Germain,home,Rabiot,59,False,False
+UCL_2015-16_119,2015-16,Manchester City,away,De Bruyne,38,False,False
+UCL_2015-16_119,2015-16,Manchester City,away,Fernandinho,72,False,False
+UCL_2015-16_120,2015-16,Manchester City,home,De Bruyne,76,False,False
+UCL_2015-16_122,2015-16,Real Madrid,home,Fernando,20,False,True
+UCL_2015-16_123,2015-16,Atlético Madrid,home,Saúl,11,False,False
+UCL_2015-16_124,2015-16,Bayern Munich,home,Alonso,31,False,False
+UCL_2015-16_124,2015-16,Bayern Munich,home,Lewandowski,74,False,False
+UCL_2015-16_124,2015-16,Atlético Madrid,away,Griezmann,54,False,False
+UCL_2015-16_125,2015-16,Real Madrid,home,Ramos,15,False,False
+UCL_2015-16_125,2015-16,Atlético Madrid,away,Carrasco,79,False,False
+UCL_2016-17_126,2016-17,Paris Saint-Germain,home,Cavani,1,False,False
+UCL_2016-17_126,2016-17,Arsenal,away,Sánchez,78,False,False
+UCL_2016-17_127,2016-17,Basel,home,Steffen,79,False,False
+UCL_2016-17_127,2016-17,Ludogorets Razgrad,away,Cafu,45,False,False
+UCL_2016-17_128,2016-17,Ludogorets Razgrad,home,Natanael,16,False,False
+UCL_2016-17_128,2016-17,Paris Saint-Germain,away,Matuidi,41,False,False
+UCL_2016-17_128,2016-17,Paris Saint-Germain,away,Cavani,56,False,False
+UCL_2016-17_128,2016-17,Paris Saint-Germain,away,Cavani,60,False,False
+UCL_2016-17_129,2016-17,Arsenal,home,Walcott,7,False,False
+UCL_2016-17_129,2016-17,Arsenal,home,Walcott,26,False,False
+UCL_2016-17_130,2016-17,Arsenal,home,Sánchez,13,False,False
+UCL_2016-17_130,2016-17,Arsenal,home,Walcott,42,False,False
+UCL_2016-17_130,2016-17,Arsenal,home,Oxlade-Chamberlain,47,False,False
+UCL_2016-17_130,2016-17,Arsenal,home,Özil,56,False,False
+UCL_2016-17_130,2016-17,Arsenal,home,Özil,83,False,False
+UCL_2016-17_130,2016-17,Arsenal,home,Özil,87,False,False
+UCL_2016-17_131,2016-17,Paris Saint-Germain,home,Di María,40,False,False
+UCL_2016-17_131,2016-17,Paris Saint-Germain,home,Lucas,62,False,False
+UCL_2016-17_131,2016-17,Paris Saint-Germain,home,Cavani,90+3,True,False
+UCL_2016-17_132,2016-17,Ludogorets Razgrad,home,Cafu,12,False,False
+UCL_2016-17_132,2016-17,Ludogorets Razgrad,home,Keșerü,15,False,False
+UCL_2016-17_132,2016-17,Arsenal,away,Xhaka,20,False,False
+UCL_2016-17_132,2016-17,Arsenal,away,Giroud,42,False,False
+UCL_2016-17_132,2016-17,Arsenal,away,Özil,88,False,False
+UCL_2016-17_133,2016-17,Basel,home,Zuffi,76,False,False
+UCL_2016-17_133,2016-17,Paris Saint-Germain,away,Matuidi,43,False,False
+UCL_2016-17_133,2016-17,Paris Saint-Germain,away,Meunier,90,False,False
+UCL_2016-17_134,2016-17,Arsenal,home,Giroud,45+1,True,False
+UCL_2016-17_134,2016-17,Arsenal,home,Verratti,60,False,True
+UCL_2016-17_134,2016-17,Paris Saint-Germain,away,Cavani,18,False,False
+UCL_2016-17_134,2016-17,Paris Saint-Germain,away,Iwobi,77,False,True
+UCL_2016-17_136,2016-17,Paris Saint-Germain,home,Cavani,61,False,False
+UCL_2016-17_136,2016-17,Paris Saint-Germain,home,Di María,90+2,False,False
+UCL_2016-17_136,2016-17,Ludogorets Razgrad,away,Misidjan,15,False,False
+UCL_2016-17_136,2016-17,Ludogorets Razgrad,away,Wanderson,69,False,False
+UCL_2016-17_137,2016-17,Basel,home,Doumbia,78,False,False
+UCL_2016-17_137,2016-17,Arsenal,away,Pérez,8,False,False
+UCL_2016-17_137,2016-17,Arsenal,away,Pérez,16,False,False
+UCL_2016-17_137,2016-17,Arsenal,away,Pérez,47,False,False
+UCL_2016-17_137,2016-17,Arsenal,away,Iwobi,53,False,False
+UCL_2016-17_138,2016-17,Dynamo Kyiv,home,Harmash,26,False,False
+UCL_2016-17_138,2016-17,Napoli,away,Milik,36,False,False
+UCL_2016-17_138,2016-17,Napoli,away,Milik,45+2,False,False
+UCL_2016-17_139,2016-17,Benfica,home,Cervi,12,False,False
+UCL_2016-17_139,2016-17,Beşiktaş,away,Talisca,90+3,False,False
+UCL_2016-17_140,2016-17,Beşiktaş,home,Quaresma,29,False,False
+UCL_2016-17_140,2016-17,Dynamo Kyiv,away,Tsyhankov,65,False,False
+UCL_2016-17_141,2016-17,Napoli,home,Hamšík,20,False,False
+UCL_2016-17_141,2016-17,Napoli,home,Mertens,51,False,False
+UCL_2016-17_141,2016-17,Napoli,home,Mertens,58,False,False
+UCL_2016-17_141,2016-17,Napoli,home,Milik,54,True,False
+UCL_2016-17_141,2016-17,Benfica,away,Guedes,70,False,False
+UCL_2016-17_141,2016-17,Benfica,away,Salvio,86,False,False
+UCL_2016-17_142,2016-17,Napoli,home,Mertens,30,False,False
+UCL_2016-17_142,2016-17,Napoli,home,Gabbiadini,69,True,False
+UCL_2016-17_142,2016-17,Beşiktaş,away,Adriano,12,False,False
+UCL_2016-17_142,2016-17,Beşiktaş,away,Aboubakar,38,False,False
+UCL_2016-17_142,2016-17,Beşiktaş,away,Aboubakar,86,False,False
+UCL_2016-17_143,2016-17,Benfica,away,Salvio,9,True,False
+UCL_2016-17_143,2016-17,Benfica,away,Cervi,55,False,False
+UCL_2016-17_144,2016-17,Beşiktaş,home,Quaresma,79,True,False
+UCL_2016-17_144,2016-17,Napoli,away,Hamšík,82,False,False
+UCL_2016-17_145,2016-17,Benfica,home,Salvio,45+2,True,False
+UCL_2016-17_146,2016-17,Beşiktaş,home,Tosun,58,False,False
+UCL_2016-17_146,2016-17,Beşiktaş,home,Quaresma,83,True,False
+UCL_2016-17_146,2016-17,Beşiktaş,home,Aboubakar,89,False,False
+UCL_2016-17_146,2016-17,Benfica,away,Guedes,10,False,False
+UCL_2016-17_146,2016-17,Benfica,away,Semedo,25,False,False
+UCL_2016-17_146,2016-17,Benfica,away,Fejsa,31,False,False
+UCL_2016-17_148,2016-17,Dynamo Kyiv,home,Besyedin,9,False,False
+UCL_2016-17_148,2016-17,Dynamo Kyiv,home,Yarmolenko,30,True,False
+UCL_2016-17_148,2016-17,Dynamo Kyiv,home,Buyalskyi,32,False,False
+UCL_2016-17_148,2016-17,Dynamo Kyiv,home,González,45+3,False,False
+UCL_2016-17_148,2016-17,Dynamo Kyiv,home,Sydorchuk,60,False,False
+UCL_2016-17_148,2016-17,Dynamo Kyiv,home,Moraes,77,False,False
+UCL_2016-17_149,2016-17,Benfica,home,Jiménez,87,False,False
+UCL_2016-17_149,2016-17,Napoli,away,Callejón,60,False,False
+UCL_2016-17_149,2016-17,Napoli,away,Mertens,79,False,False
+UCL_2016-17_150,2016-17,Barcelona,home,Messi,3,False,False
+UCL_2016-17_150,2016-17,Barcelona,home,Messi,27,False,False
+UCL_2016-17_150,2016-17,Barcelona,home,Messi,60,False,False
+UCL_2016-17_150,2016-17,Barcelona,home,Neymar,50,False,False
+UCL_2016-17_150,2016-17,Barcelona,home,Iniesta,59,False,False
+UCL_2016-17_150,2016-17,Barcelona,home,L. Suárez,75,False,False
+UCL_2016-17_150,2016-17,Barcelona,home,L. Suárez,88,False,False
+UCL_2016-17_151,2016-17,Manchester City,home,Agüero,9,False,False
+UCL_2016-17_151,2016-17,Manchester City,home,Agüero,28,True,False
+UCL_2016-17_151,2016-17,Manchester City,home,Agüero,77,False,False
+UCL_2016-17_151,2016-17,Manchester City,home,Iheanacho,90+1,False,False
+UCL_2016-17_152,2016-17,Borussia Mönchengladbach,home,Hazard,34,False,False
+UCL_2016-17_152,2016-17,Barcelona,away,Turan,65,False,False
+UCL_2016-17_152,2016-17,Barcelona,away,Piqué,74,False,False
+UCL_2016-17_153,2016-17,Celtic,home,Dembélé,3,False,False
+UCL_2016-17_153,2016-17,Celtic,home,Dembélé,47,False,False
+UCL_2016-17_153,2016-17,Celtic,home,Sterling,20,False,True
+UCL_2016-17_153,2016-17,Manchester City,away,Fernandinho,12,False,False
+UCL_2016-17_153,2016-17,Manchester City,away,Sterling,28,False,False
+UCL_2016-17_153,2016-17,Manchester City,away,Nolito,55,False,False
+UCL_2016-17_154,2016-17,Borussia Mönchengladbach,away,Stindl,57,False,False
+UCL_2016-17_154,2016-17,Borussia Mönchengladbach,away,Hahn,77,False,False
+UCL_2016-17_155,2016-17,Barcelona,home,Messi,17,False,False
+UCL_2016-17_155,2016-17,Barcelona,home,Messi,61,False,False
+UCL_2016-17_155,2016-17,Barcelona,home,Messi,69,False,False
+UCL_2016-17_155,2016-17,Barcelona,home,Neymar,89,False,False
+UCL_2016-17_156,2016-17,Borussia Mönchengladbach,home,Stindl,32,False,False
+UCL_2016-17_156,2016-17,Celtic,away,Dembélé,76,True,False
+UCL_2016-17_157,2016-17,Manchester City,home,Gündoğan,39,False,False
+UCL_2016-17_157,2016-17,Manchester City,home,Gündoğan,74,False,False
+UCL_2016-17_157,2016-17,Manchester City,home,De Bruyne,51,False,False
+UCL_2016-17_157,2016-17,Barcelona,away,Messi,21,False,False
+UCL_2016-17_158,2016-17,Barcelona,away,Messi,24,False,False
+UCL_2016-17_158,2016-17,Barcelona,away,Messi,56,True,False
+UCL_2016-17_159,2016-17,Borussia Mönchengladbach,home,Raffael,23,False,False
+UCL_2016-17_159,2016-17,Manchester City,away,Silva,45+1,False,False
+UCL_2016-17_160,2016-17,Barcelona,home,Messi,16,False,False
+UCL_2016-17_160,2016-17,Barcelona,home,Turan,50,False,False
+UCL_2016-17_160,2016-17,Barcelona,home,Turan,53,False,False
+UCL_2016-17_160,2016-17,Barcelona,home,Turan,67,False,False
+UCL_2016-17_161,2016-17,Manchester City,home,Iheanacho,8,False,False
+UCL_2016-17_161,2016-17,Celtic,away,Roberts,4,False,False
+UCL_2016-17_162,2016-17,Bayern Munich,home,Lewandowski,28,True,False
+UCL_2016-17_162,2016-17,Bayern Munich,home,Müller,45+2,False,False
+UCL_2016-17_162,2016-17,Bayern Munich,home,Kimmich,53,False,False
+UCL_2016-17_162,2016-17,Bayern Munich,home,Kimmich,60,False,False
+UCL_2016-17_162,2016-17,Bayern Munich,home,Bernat,90,False,False
+UCL_2016-17_163,2016-17,Atlético Madrid,away,Saúl,43,False,False
+UCL_2016-17_164,2016-17,Atlético Madrid,home,Carrasco,35,False,False
+UCL_2016-17_165,2016-17,Rostov,home,Poloz,8,False,False
+UCL_2016-17_165,2016-17,Rostov,home,Poloz,37,False,False
+UCL_2016-17_165,2016-17,PSV Eindhoven,away,Pröpper,14,False,False
+UCL_2016-17_165,2016-17,PSV Eindhoven,away,L. de Jong,45+1,False,False
+UCL_2016-17_166,2016-17,Atlético Madrid,away,Carrasco,62,False,False
+UCL_2016-17_167,2016-17,Bayern Munich,home,Müller,13,False,False
+UCL_2016-17_167,2016-17,Bayern Munich,home,Kimmich,21,False,False
+UCL_2016-17_167,2016-17,Bayern Munich,home,Lewandowski,59,False,False
+UCL_2016-17_167,2016-17,Bayern Munich,home,Robben,84,False,False
+UCL_2016-17_167,2016-17,PSV Eindhoven,away,Narsingh,41,False,False
+UCL_2016-17_168,2016-17,Atlético Madrid,home,Griezmann,28,False,False
+UCL_2016-17_168,2016-17,Atlético Madrid,home,Griezmann,90+3,False,False
+UCL_2016-17_168,2016-17,Rostov,away,Azmoun,30,False,False
+UCL_2016-17_169,2016-17,PSV Eindhoven,home,Arias,14,False,False
+UCL_2016-17_169,2016-17,Bayern Munich,away,Lewandowski,34,True,False
+UCL_2016-17_169,2016-17,Bayern Munich,away,Lewandowski,74,False,False
+UCL_2016-17_170,2016-17,Rostov,home,Azmoun,44,False,False
+UCL_2016-17_170,2016-17,Rostov,home,Poloz,50,True,False
+UCL_2016-17_170,2016-17,Rostov,home,Noboa,67,False,False
+UCL_2016-17_170,2016-17,Bayern Munich,away,Douglas Costa,35,False,False
+UCL_2016-17_170,2016-17,Bayern Munich,away,Bernat,52,False,False
+UCL_2016-17_171,2016-17,Atlético Madrid,home,Gameiro,55,False,False
+UCL_2016-17_171,2016-17,Atlético Madrid,home,Griezmann,66,False,False
+UCL_2016-17_172,2016-17,Bayern Munich,home,Lewandowski,28,False,False
+UCL_2016-17_174,2016-17,Bayer Leverkusen,home,Mehmedi,9,False,False
+UCL_2016-17_174,2016-17,Bayer Leverkusen,home,Çalhanoğlu,15,False,False
+UCL_2016-17_174,2016-17,CSKA Moscow,away,Dzagoev,36,False,False
+UCL_2016-17_174,2016-17,CSKA Moscow,away,Eremenko,38,False,False
+UCL_2016-17_175,2016-17,Tottenham Hotspur,home,Alderweireld,45,False,False
+UCL_2016-17_175,2016-17,Monaco,away,Silva,15,False,False
+UCL_2016-17_175,2016-17,Monaco,away,Lemar,31,False,False
+UCL_2016-17_176,2016-17,Monaco,home,Glik,90+4,False,False
+UCL_2016-17_176,2016-17,Bayer Leverkusen,away,Hernández,74,False,False
+UCL_2016-17_177,2016-17,Tottenham Hotspur,away,Son Heung-min,71,False,False
+UCL_2016-17_178,2016-17,CSKA Moscow,home,Traoré,34,False,False
+UCL_2016-17_178,2016-17,Monaco,away,Silva,87,False,False
+UCL_2016-17_180,2016-17,Monaco,home,Germain,13,False,False
+UCL_2016-17_180,2016-17,Monaco,home,Falcao,29,False,False
+UCL_2016-17_180,2016-17,Monaco,home,Falcao,41,False,False
+UCL_2016-17_181,2016-17,Bayer Leverkusen,away,Kampl,65,False,False
+UCL_2016-17_182,2016-17,CSKA Moscow,home,Natcho,76,True,False
+UCL_2016-17_182,2016-17,Bayer Leverkusen,away,Volland,16,False,False
+UCL_2016-17_183,2016-17,Monaco,home,Sidibé,48,False,False
+UCL_2016-17_183,2016-17,Monaco,home,Lemar,53,False,False
+UCL_2016-17_183,2016-17,Tottenham Hotspur,away,Kane,52,True,False
+UCL_2016-17_184,2016-17,Bayer Leverkusen,home,Yurchenko,30,False,False
+UCL_2016-17_184,2016-17,Bayer Leverkusen,home,Brandt,48,False,False
+UCL_2016-17_184,2016-17,Bayer Leverkusen,home,De Sanctis,82,False,True
+UCL_2016-17_185,2016-17,Tottenham Hotspur,home,Alli,38,False,False
+UCL_2016-17_185,2016-17,Tottenham Hotspur,home,Kane,45+1,False,False
+UCL_2016-17_185,2016-17,Tottenham Hotspur,home,Akinfeev,77,False,True
+UCL_2016-17_185,2016-17,CSKA Moscow,away,Dzagoev,33,False,False
+UCL_2016-17_186,2016-17,Real Madrid,home,Ronaldo,89,False,False
+UCL_2016-17_186,2016-17,Real Madrid,home,Morata,90+4,False,False
+UCL_2016-17_186,2016-17,Sporting CP,away,Bruno César,48,False,False
+UCL_2016-17_187,2016-17,Borussia Dortmund,away,Götze,7,False,False
+UCL_2016-17_187,2016-17,Borussia Dortmund,away,Papastathopoulos,15,False,False
+UCL_2016-17_187,2016-17,Borussia Dortmund,away,Bartra,17,False,False
+UCL_2016-17_187,2016-17,Borussia Dortmund,away,Guerreiro,51,False,False
+UCL_2016-17_187,2016-17,Borussia Dortmund,away,Castro,76,False,False
+UCL_2016-17_187,2016-17,Borussia Dortmund,away,Aubameyang,87,False,False
+UCL_2016-17_188,2016-17,Borussia Dortmund,home,Aubameyang,43,False,False
+UCL_2016-17_188,2016-17,Borussia Dortmund,home,Schürrle,87,False,False
+UCL_2016-17_188,2016-17,Real Madrid,away,Ronaldo,17,False,False
+UCL_2016-17_188,2016-17,Real Madrid,away,Varane,68,False,False
+UCL_2016-17_189,2016-17,Sporting CP,home,B. Ruiz,28,False,False
+UCL_2016-17_189,2016-17,Sporting CP,home,Dost,37,False,False
+UCL_2016-17_190,2016-17,Sporting CP,home,Bruno César,67,False,False
+UCL_2016-17_190,2016-17,Borussia Dortmund,away,Aubameyang,9,False,False
+UCL_2016-17_190,2016-17,Borussia Dortmund,away,Weigl,43,False,False
+UCL_2016-17_191,2016-17,Real Madrid,home,Bale,16,False,False
+UCL_2016-17_191,2016-17,Real Madrid,home,Jodłowiec,20,False,True
+UCL_2016-17_191,2016-17,Real Madrid,home,Asensio,37,False,False
+UCL_2016-17_191,2016-17,Real Madrid,home,Vázquez,68,False,False
+UCL_2016-17_191,2016-17,Real Madrid,home,Morata,84,False,False
+UCL_2016-17_191,2016-17,Legia Warsaw,away,Radović,22,True,False
+UCL_2016-17_192,2016-17,Borussia Dortmund,home,Ramos,12,False,False
+UCL_2016-17_193,2016-17,Legia Warsaw,home,Odjidja-Ofoe,40,False,False
+UCL_2016-17_193,2016-17,Legia Warsaw,home,Radović,58,False,False
+UCL_2016-17_193,2016-17,Legia Warsaw,home,Moulin,83,False,False
+UCL_2016-17_193,2016-17,Real Madrid,away,Bale,1,False,False
+UCL_2016-17_193,2016-17,Real Madrid,away,Benzema,35,False,False
+UCL_2016-17_193,2016-17,Real Madrid,away,Kovačić,85,False,False
+UCL_2016-17_194,2016-17,Sporting CP,home,Silva,80,True,False
+UCL_2016-17_194,2016-17,Real Madrid,away,Varane,29,False,False
+UCL_2016-17_194,2016-17,Real Madrid,away,Benzema,87,False,False
+UCL_2016-17_195,2016-17,Borussia Dortmund,home,Kagawa,17,False,False
+UCL_2016-17_195,2016-17,Borussia Dortmund,home,Kagawa,18,False,False
+UCL_2016-17_195,2016-17,Borussia Dortmund,home,Şahin,20,False,False
+UCL_2016-17_195,2016-17,Borussia Dortmund,home,Dembélé,29,False,False
+UCL_2016-17_195,2016-17,Borussia Dortmund,home,Reus,32,False,False
+UCL_2016-17_195,2016-17,Borussia Dortmund,home,Reus,52,False,False
+UCL_2016-17_195,2016-17,Borussia Dortmund,home,Passlack,81,False,False
+UCL_2016-17_195,2016-17,Borussia Dortmund,home,Rzeźniczak,90+2,False,True
+UCL_2016-17_195,2016-17,Legia Warsaw,away,Prijović,10,False,False
+UCL_2016-17_195,2016-17,Legia Warsaw,away,Prijović,24,False,False
+UCL_2016-17_195,2016-17,Legia Warsaw,away,Kucharczyk,57,False,False
+UCL_2016-17_195,2016-17,Legia Warsaw,away,Nikolić,83,False,False
+UCL_2016-17_196,2016-17,Real Madrid,home,Benzema,28,False,False
+UCL_2016-17_196,2016-17,Real Madrid,home,Benzema,53,False,False
+UCL_2016-17_196,2016-17,Borussia Dortmund,away,Aubameyang,60,False,False
+UCL_2016-17_196,2016-17,Borussia Dortmund,away,Reus,88,False,False
+UCL_2016-17_197,2016-17,Legia Warsaw,home,Guilherme,30,False,False
+UCL_2016-17_198,2016-17,Leicester City,away,Albrighton,5,False,False
+UCL_2016-17_198,2016-17,Leicester City,away,Mahrez,29,False,False
+UCL_2016-17_198,2016-17,Leicester City,away,Mahrez,61,True,False
+UCL_2016-17_199,2016-17,Porto,home,Otávio,13,False,False
+UCL_2016-17_199,2016-17,Copenhagen,away,Cornelius,52,False,False
+UCL_2016-17_200,2016-17,Copenhagen,home,Denswil,53,False,True
+UCL_2016-17_200,2016-17,Copenhagen,home,Delaney,64,False,False
+UCL_2016-17_200,2016-17,Copenhagen,home,Santander,69,False,False
+UCL_2016-17_200,2016-17,Copenhagen,home,Jørgensen,90+2,False,False
+UCL_2016-17_201,2016-17,Leicester City,home,Slimani,25,False,False
+UCL_2016-17_202,2016-17,Leicester City,home,Mahrez,40,False,False
+UCL_2016-17_203,2016-17,Club Brugge,home,Vossen,12,False,False
+UCL_2016-17_203,2016-17,Porto,away,Layún,68,False,False
+UCL_2016-17_203,2016-17,Porto,away,Silva,90+3,True,False
+UCL_2016-17_205,2016-17,Porto,home,Silva,37,False,False
+UCL_2016-17_206,2016-17,Leicester City,home,Okazaki,5,False,False
+UCL_2016-17_206,2016-17,Leicester City,home,Mahrez,30,True,False
+UCL_2016-17_206,2016-17,Club Brugge,away,Izquierdo,52,False,False
+UCL_2016-17_208,2016-17,Copenhagen,away,Mechele,8,False,True
+UCL_2016-17_208,2016-17,Copenhagen,away,Jørgensen,15,False,False
+UCL_2016-17_209,2016-17,Porto,home,Silva,6,False,False
+UCL_2016-17_209,2016-17,Porto,home,Silva,64,True,False
+UCL_2016-17_209,2016-17,Porto,home,Corona,26,False,False
+UCL_2016-17_209,2016-17,Porto,home,Brahimi,44,False,False
+UCL_2016-17_209,2016-17,Porto,home,Jota,77,False,False
+UCL_2016-17_210,2016-17,Lyon,home,Tolisso,13,False,False
+UCL_2016-17_210,2016-17,Lyon,home,Ferri,49,False,False
+UCL_2016-17_210,2016-17,Lyon,home,Cornet,57,False,False
+UCL_2016-17_212,2016-17,Sevilla,home,Ben Yedder,53,False,False
+UCL_2016-17_213,2016-17,Juventus,away,Pjanić,24,False,False
+UCL_2016-17_213,2016-17,Juventus,away,Higuaín,31,False,False
+UCL_2016-17_213,2016-17,Juventus,away,Dybala,57,False,False
+UCL_2016-17_213,2016-17,Juventus,away,Dani Alves,85,False,False
+UCL_2016-17_214,2016-17,Sevilla,away,Nasri,37,False,False
+UCL_2016-17_215,2016-17,Juventus,away,Cuadrado,76,False,False
+UCL_2016-17_216,2016-17,Sevilla,home,Vietto,31,False,False
+UCL_2016-17_216,2016-17,Sevilla,home,Escudero,66,False,False
+UCL_2016-17_216,2016-17,Sevilla,home,Nzonzi,80,False,False
+UCL_2016-17_216,2016-17,Sevilla,home,Ben Yedder,87,False,False
+UCL_2016-17_217,2016-17,Juventus,home,Higuaín,13,True,False
+UCL_2016-17_217,2016-17,Lyon,away,Tolisso,85,False,False
+UCL_2016-17_218,2016-17,Lyon,away,Lacazette,72,False,False
+UCL_2016-17_219,2016-17,Sevilla,home,Pareja,9,False,False
+UCL_2016-17_219,2016-17,Juventus,away,Marchisio,45+2,True,False
+UCL_2016-17_219,2016-17,Juventus,away,Bonucci,84,False,False
+UCL_2016-17_219,2016-17,Juventus,away,Mandžukić,90+4,False,False
+UCL_2016-17_221,2016-17,Juventus,home,Higuaín,52,False,False
+UCL_2016-17_221,2016-17,Juventus,home,Rugani,73,False,False
+UCL_2016-17_222,2016-17,Manchester City,home,Sterling,26,False,False
+UCL_2016-17_222,2016-17,Manchester City,home,Agüero,58,False,False
+UCL_2016-17_222,2016-17,Manchester City,home,Agüero,71,False,False
+UCL_2016-17_222,2016-17,Manchester City,home,Stones,77,False,False
+UCL_2016-17_222,2016-17,Manchester City,home,Sané,82,False,False
+UCL_2016-17_222,2016-17,Monaco,away,Falcao,32,False,False
+UCL_2016-17_222,2016-17,Monaco,away,Falcao,61,False,False
+UCL_2016-17_222,2016-17,Monaco,away,Mbappé,40,False,False
+UCL_2016-17_223,2016-17,Monaco,home,Mbappé,8,False,False
+UCL_2016-17_223,2016-17,Monaco,home,Fabinho,29,False,False
+UCL_2016-17_223,2016-17,Monaco,home,Bakayoko,77,False,False
+UCL_2016-17_223,2016-17,Manchester City,away,Sané,71,False,False
+UCL_2016-17_224,2016-17,Real Madrid,home,Benzema,18,False,False
+UCL_2016-17_224,2016-17,Real Madrid,home,Kroos,49,False,False
+UCL_2016-17_224,2016-17,Real Madrid,home,Casemiro,54,False,False
+UCL_2016-17_224,2016-17,Napoli,away,Insigne,8,False,False
+UCL_2016-17_225,2016-17,Napoli,home,Mertens,24,False,False
+UCL_2016-17_225,2016-17,Real Madrid,away,Ramos,52,False,False
+UCL_2016-17_225,2016-17,Real Madrid,away,Mertens,57,False,True
+UCL_2016-17_225,2016-17,Real Madrid,away,Morata,90+1,False,False
+UCL_2016-17_226,2016-17,Benfica,home,Mitroglou,48,False,False
+UCL_2016-17_227,2016-17,Borussia Dortmund,home,Aubameyang,4,False,False
+UCL_2016-17_227,2016-17,Borussia Dortmund,home,Aubameyang,61,False,False
+UCL_2016-17_227,2016-17,Borussia Dortmund,home,Aubameyang,85,False,False
+UCL_2016-17_227,2016-17,Borussia Dortmund,home,Pulisic,59,False,False
+UCL_2016-17_228,2016-17,Bayern Munich,home,Robben,11,False,False
+UCL_2016-17_228,2016-17,Bayern Munich,home,Lewandowski,53,False,False
+UCL_2016-17_228,2016-17,Bayern Munich,home,Thiago,56,False,False
+UCL_2016-17_228,2016-17,Bayern Munich,home,Thiago,63,False,False
+UCL_2016-17_228,2016-17,Bayern Munich,home,Müller,88,False,False
+UCL_2016-17_228,2016-17,Arsenal,away,Sánchez,30,False,False
+UCL_2016-17_229,2016-17,Arsenal,home,Walcott,20,False,False
+UCL_2016-17_229,2016-17,Bayern Munich,away,Lewandowski,55,True,False
+UCL_2016-17_229,2016-17,Bayern Munich,away,Robben,68,False,False
+UCL_2016-17_229,2016-17,Bayern Munich,away,Douglas Costa,78,False,False
+UCL_2016-17_229,2016-17,Bayern Munich,away,Vidal,80,False,False
+UCL_2016-17_229,2016-17,Bayern Munich,away,Vidal,85,False,False
+UCL_2016-17_230,2016-17,Juventus,away,Pjaca,72,False,False
+UCL_2016-17_230,2016-17,Juventus,away,Dani Alves,74,False,False
+UCL_2016-17_231,2016-17,Juventus,home,Dybala,42,True,False
+UCL_2016-17_232,2016-17,Bayer Leverkusen,home,Bellarabi,48,False,False
+UCL_2016-17_232,2016-17,Bayer Leverkusen,home,Savić,68,False,True
+UCL_2016-17_232,2016-17,Atlético Madrid,away,Saúl,17,False,False
+UCL_2016-17_232,2016-17,Atlético Madrid,away,Griezmann,25,False,False
+UCL_2016-17_232,2016-17,Atlético Madrid,away,Gameiro,59,True,False
+UCL_2016-17_232,2016-17,Atlético Madrid,away,Torres,86,False,False
+UCL_2016-17_234,2016-17,Paris Saint-Germain,home,Di María,18,False,False
+UCL_2016-17_234,2016-17,Paris Saint-Germain,home,Di María,55,False,False
+UCL_2016-17_234,2016-17,Paris Saint-Germain,home,Draxler,40,False,False
+UCL_2016-17_234,2016-17,Paris Saint-Germain,home,Cavani,72,False,False
+UCL_2016-17_235,2016-17,Barcelona,home,L. Suárez,3,False,False
+UCL_2016-17_235,2016-17,Barcelona,home,Kurzawa,40,False,True
+UCL_2016-17_235,2016-17,Barcelona,home,Messi,50,True,False
+UCL_2016-17_235,2016-17,Barcelona,home,Neymar,88,False,False
+UCL_2016-17_235,2016-17,Barcelona,home,Neymar,90+1,True,False
+UCL_2016-17_235,2016-17,Barcelona,home,Roberto,90+5,False,False
+UCL_2016-17_235,2016-17,Paris Saint-Germain,away,Cavani,62,False,False
+UCL_2016-17_236,2016-17,Sevilla,home,Sarabia,25,False,False
+UCL_2016-17_236,2016-17,Sevilla,home,Correa,62,False,False
+UCL_2016-17_236,2016-17,Leicester City,away,Vardy,73,False,False
+UCL_2016-17_237,2016-17,Leicester City,home,Morgan,27,False,False
+UCL_2016-17_237,2016-17,Leicester City,home,Albrighton,54,False,False
+UCL_2016-17_238,2016-17,Atlético Madrid,home,Griezmann,28,True,False
+UCL_2016-17_239,2016-17,Leicester City,home,Vardy,61,False,False
+UCL_2016-17_239,2016-17,Atlético Madrid,away,Saúl,26,False,False
+UCL_2016-17_240,2016-17,Borussia Dortmund,home,Dembélé,57,False,False
+UCL_2016-17_240,2016-17,Borussia Dortmund,home,Kagawa,84,False,False
+UCL_2016-17_240,2016-17,Monaco,away,Mbappé,19,False,False
+UCL_2016-17_240,2016-17,Monaco,away,Mbappé,79,False,False
+UCL_2016-17_240,2016-17,Monaco,away,Bender,35,False,True
+UCL_2016-17_241,2016-17,Monaco,home,Mbappé,3,False,False
+UCL_2016-17_241,2016-17,Monaco,home,Falcao,17,False,False
+UCL_2016-17_241,2016-17,Monaco,home,Germain,81,False,False
+UCL_2016-17_241,2016-17,Borussia Dortmund,away,Reus,48,False,False
+UCL_2016-17_242,2016-17,Bayern Munich,home,Vidal,25,False,False
+UCL_2016-17_242,2016-17,Real Madrid,away,Ronaldo,47,False,False
+UCL_2016-17_242,2016-17,Real Madrid,away,Ronaldo,77,False,False
+UCL_2016-17_243,2016-17,Real Madrid,home,Ronaldo,76,False,False
+UCL_2016-17_243,2016-17,Real Madrid,home,Ronaldo,105,False,False
+UCL_2016-17_243,2016-17,Real Madrid,home,Ronaldo,110,False,False
+UCL_2016-17_243,2016-17,Real Madrid,home,Asensio,112,False,False
+UCL_2016-17_243,2016-17,Bayern Munich,away,Lewandowski,53,True,False
+UCL_2016-17_243,2016-17,Bayern Munich,away,Ramos,78,False,True
+UCL_2016-17_244,2016-17,Juventus,home,Dybala,7,False,False
+UCL_2016-17_244,2016-17,Juventus,home,Dybala,22,False,False
+UCL_2016-17_244,2016-17,Juventus,home,Chiellini,55,False,False
+UCL_2016-17_246,2016-17,Real Madrid,home,Ronaldo,10,False,False
+UCL_2016-17_246,2016-17,Real Madrid,home,Ronaldo,73,False,False
+UCL_2016-17_246,2016-17,Real Madrid,home,Ronaldo,86,False,False
+UCL_2016-17_247,2016-17,Atlético Madrid,home,Saúl,12,False,False
+UCL_2016-17_247,2016-17,Atlético Madrid,home,Griezmann,16,True,False
+UCL_2016-17_247,2016-17,Real Madrid,away,Isco,42,False,False
+UCL_2016-17_248,2016-17,Juventus,away,Higuaín,29,False,False
+UCL_2016-17_248,2016-17,Juventus,away,Higuaín,59,False,False
+UCL_2016-17_249,2016-17,Juventus,home,Mandžukić,33,False,False
+UCL_2016-17_249,2016-17,Juventus,home,Dani Alves,44,False,False
+UCL_2016-17_249,2016-17,Monaco,away,Mbappé,69,False,False
+UCL_2016-17_250,2016-17,Juventus,home,Mandžukić,27,False,False
+UCL_2016-17_250,2016-17,Real Madrid,away,Ronaldo,20,False,False
+UCL_2016-17_250,2016-17,Real Madrid,away,Ronaldo,64,False,False
+UCL_2016-17_250,2016-17,Real Madrid,away,Casemiro,61,False,False
+UCL_2016-17_250,2016-17,Real Madrid,away,Asensio,90,False,False
+UCL_2017-18_251,2017-18,Benfica,home,Seferovic,50,False,False
+UCL_2017-18_251,2017-18,CSKA Moscow,away,Vitinho,63,True,False
+UCL_2017-18_251,2017-18,CSKA Moscow,away,Zhamaletdinov,71,False,False
+UCL_2017-18_252,2017-18,Manchester United,home,Fellaini,35,False,False
+UCL_2017-18_252,2017-18,Manchester United,home,Lukaku,53,False,False
+UCL_2017-18_252,2017-18,Manchester United,home,Rashford,84,False,False
+UCL_2017-18_253,2017-18,Basel,home,Lang,2,False,False
+UCL_2017-18_253,2017-18,Basel,home,Oberlin,20,False,False
+UCL_2017-18_253,2017-18,Basel,home,Oberlin,69,False,False
+UCL_2017-18_253,2017-18,Basel,home,Van Wolfswinkel,60,True,False
+UCL_2017-18_253,2017-18,Basel,home,Riveros,76,False,False
+UCL_2017-18_254,2017-18,CSKA Moscow,home,Kuchayev,90,False,False
+UCL_2017-18_254,2017-18,Manchester United,away,Lukaku,4,False,False
+UCL_2017-18_254,2017-18,Manchester United,away,Lukaku,27,False,False
+UCL_2017-18_254,2017-18,Manchester United,away,Martial,19,True,False
+UCL_2017-18_254,2017-18,Manchester United,away,Mkhitaryan,57,False,False
+UCL_2017-18_255,2017-18,Basel,away,Xhaka,29,False,False
+UCL_2017-18_255,2017-18,Basel,away,Oberlin,90,False,False
+UCL_2017-18_256,2017-18,Manchester United,away,Rashford,64,False,False
+UCL_2017-18_257,2017-18,Basel,home,Zuffi,32,False,False
+UCL_2017-18_257,2017-18,CSKA Moscow,away,Dzagoev,65,False,False
+UCL_2017-18_257,2017-18,CSKA Moscow,away,Wernbloom,79,False,False
+UCL_2017-18_258,2017-18,Manchester United,home,Svilar,45,False,True
+UCL_2017-18_258,2017-18,Manchester United,home,Blind,78,True,False
+UCL_2017-18_259,2017-18,CSKA Moscow,home,Shchennikov,13,False,False
+UCL_2017-18_259,2017-18,CSKA Moscow,home,Jardel,56,False,True
+UCL_2017-18_260,2017-18,Basel,home,Lang,89,False,False
+UCL_2017-18_261,2017-18,Basel,away,Elyounoussi,5,False,False
+UCL_2017-18_261,2017-18,Basel,away,Oberlin,65,False,False
+UCL_2017-18_262,2017-18,Manchester United,home,Lukaku,64,False,False
+UCL_2017-18_262,2017-18,Manchester United,home,Rashford,66,False,False
+UCL_2017-18_262,2017-18,CSKA Moscow,away,Vitinho,45,False,False
+UCL_2017-18_263,2017-18,Bayern Munich,home,Lewandowski,12,True,False
+UCL_2017-18_263,2017-18,Bayern Munich,home,Thiago,65,False,False
+UCL_2017-18_263,2017-18,Bayern Munich,home,Kimmich,90,False,False
+UCL_2017-18_264,2017-18,Paris Saint-Germain,away,Neymar,19,False,False
+UCL_2017-18_264,2017-18,Paris Saint-Germain,away,Mbappé,34,False,False
+UCL_2017-18_264,2017-18,Paris Saint-Germain,away,Cavani,40,True,False
+UCL_2017-18_264,2017-18,Paris Saint-Germain,away,Cavani,85,False,False
+UCL_2017-18_264,2017-18,Paris Saint-Germain,away,Lustig,83,False,True
+UCL_2017-18_265,2017-18,Paris Saint-Germain,home,Dani Alves,2,False,False
+UCL_2017-18_265,2017-18,Paris Saint-Germain,home,Cavani,31,False,False
+UCL_2017-18_265,2017-18,Paris Saint-Germain,home,Neymar,63,False,False
+UCL_2017-18_266,2017-18,Celtic,away,Griffiths,38,False,False
+UCL_2017-18_266,2017-18,Celtic,away,Roberts,50,False,False
+UCL_2017-18_266,2017-18,Celtic,away,Sinclair,90+3,False,False
+UCL_2017-18_267,2017-18,Paris Saint-Germain,away,Mbappé,3,False,False
+UCL_2017-18_267,2017-18,Paris Saint-Germain,away,Cavani,44,False,False
+UCL_2017-18_267,2017-18,Paris Saint-Germain,away,Neymar,66,False,False
+UCL_2017-18_267,2017-18,Paris Saint-Germain,away,Di María,88,False,False
+UCL_2017-18_268,2017-18,Bayern Munich,home,Müller,17,False,False
+UCL_2017-18_268,2017-18,Bayern Munich,home,Kimmich,29,False,False
+UCL_2017-18_268,2017-18,Bayern Munich,home,Hummels,51,False,False
+UCL_2017-18_269,2017-18,Paris Saint-Germain,home,Verratti,30,False,False
+UCL_2017-18_269,2017-18,Paris Saint-Germain,home,Neymar,45+4,False,False
+UCL_2017-18_269,2017-18,Paris Saint-Germain,home,Kurzawa,52,False,False
+UCL_2017-18_269,2017-18,Paris Saint-Germain,home,Kurzawa,72,False,False
+UCL_2017-18_269,2017-18,Paris Saint-Germain,home,Kurzawa,78,False,False
+UCL_2017-18_270,2017-18,Celtic,home,McGregor,74,False,False
+UCL_2017-18_270,2017-18,Bayern Munich,away,Coman,22,False,False
+UCL_2017-18_270,2017-18,Bayern Munich,away,Martínez,77,False,False
+UCL_2017-18_271,2017-18,Anderlecht,home,Hanni,63,False,False
+UCL_2017-18_271,2017-18,Bayern Munich,away,Lewandowski,51,False,False
+UCL_2017-18_271,2017-18,Bayern Munich,away,Tolisso,77,False,False
+UCL_2017-18_272,2017-18,Paris Saint-Germain,home,Neymar,9,False,False
+UCL_2017-18_272,2017-18,Paris Saint-Germain,home,Neymar,22,False,False
+UCL_2017-18_272,2017-18,Paris Saint-Germain,home,Cavani,28,False,False
+UCL_2017-18_272,2017-18,Paris Saint-Germain,home,Cavani,79,False,False
+UCL_2017-18_272,2017-18,Paris Saint-Germain,home,Mbappé,35,False,False
+UCL_2017-18_272,2017-18,Paris Saint-Germain,home,Verratti,75,False,False
+UCL_2017-18_272,2017-18,Paris Saint-Germain,home,Dani Alves,80,False,False
+UCL_2017-18_272,2017-18,Celtic,away,Dembélé,1,False,False
+UCL_2017-18_273,2017-18,Bayern Munich,home,Lewandowski,8,False,False
+UCL_2017-18_273,2017-18,Bayern Munich,home,Tolisso,37,False,False
+UCL_2017-18_273,2017-18,Bayern Munich,home,Tolisso,69,False,False
+UCL_2017-18_273,2017-18,Paris Saint-Germain,away,Mbappé,50,False,False
+UCL_2017-18_274,2017-18,Anderlecht,away,Šimunović,62,False,True
+UCL_2017-18_275,2017-18,Chelsea,home,Pedro,5,False,False
+UCL_2017-18_275,2017-18,Chelsea,home,Zappacosta,30,False,False
+UCL_2017-18_275,2017-18,Chelsea,home,Azpilicueta,55,False,False
+UCL_2017-18_275,2017-18,Chelsea,home,Bakayoko,71,False,False
+UCL_2017-18_275,2017-18,Chelsea,home,Batshuayi,76,False,False
+UCL_2017-18_275,2017-18,Chelsea,home,Medvedev,82,False,True
+UCL_2017-18_277,2017-18,Qarabağ,home,Pedro Henrique,28,False,False
+UCL_2017-18_277,2017-18,Roma,away,Manolas,7,False,False
+UCL_2017-18_277,2017-18,Roma,away,Džeko,15,False,False
+UCL_2017-18_278,2017-18,Atlético Madrid,home,Griezmann,40,True,False
+UCL_2017-18_278,2017-18,Chelsea,away,Morata,60,False,False
+UCL_2017-18_278,2017-18,Chelsea,away,Batshuayi,90+3,False,False
+UCL_2017-18_280,2017-18,Chelsea,home,David Luiz,11,False,False
+UCL_2017-18_280,2017-18,Chelsea,home,Hazard,37,False,False
+UCL_2017-18_280,2017-18,Chelsea,home,Hazard,75,False,False
+UCL_2017-18_280,2017-18,Roma,away,Kolarov,40,False,False
+UCL_2017-18_280,2017-18,Roma,away,Džeko,64,False,False
+UCL_2017-18_280,2017-18,Roma,away,Džeko,70,False,False
+UCL_2017-18_281,2017-18,Atlético Madrid,home,Partey,56,False,False
+UCL_2017-18_281,2017-18,Qarabağ,away,Míchel,40,False,False
+UCL_2017-18_282,2017-18,Roma,home,El Shaarawy,1,False,False
+UCL_2017-18_282,2017-18,Roma,home,El Shaarawy,36,False,False
+UCL_2017-18_282,2017-18,Roma,home,Perotti,63,False,False
+UCL_2017-18_283,2017-18,Chelsea,away,Hazard,21,True,False
+UCL_2017-18_283,2017-18,Chelsea,away,Willian,36,False,False
+UCL_2017-18_283,2017-18,Chelsea,away,Willian,85,False,False
+UCL_2017-18_283,2017-18,Chelsea,away,Fàbregas,73,True,False
+UCL_2017-18_284,2017-18,Atlético Madrid,home,Griezmann,69,False,False
+UCL_2017-18_284,2017-18,Atlético Madrid,home,Gameiro,85,False,False
+UCL_2017-18_285,2017-18,Chelsea,home,Savić,75,False,True
+UCL_2017-18_285,2017-18,Atlético Madrid,away,Saúl,56,False,False
+UCL_2017-18_286,2017-18,Roma,home,Perotti,53,False,False
+UCL_2017-18_287,2017-18,Barcelona,home,Messi,45,False,False
+UCL_2017-18_287,2017-18,Barcelona,home,Messi,69,False,False
+UCL_2017-18_287,2017-18,Barcelona,home,Rakitić,56,False,False
+UCL_2017-18_288,2017-18,Olympiacos,home,Pardo,89,False,False
+UCL_2017-18_288,2017-18,Olympiacos,home,Pardo,90+3,False,False
+UCL_2017-18_288,2017-18,Sporting CP,away,Doumbia,2,False,False
+UCL_2017-18_288,2017-18,Sporting CP,away,Martins,13,False,False
+UCL_2017-18_288,2017-18,Sporting CP,away,Fernandes,43,False,False
+UCL_2017-18_289,2017-18,Barcelona,away,Coates,49,False,True
+UCL_2017-18_290,2017-18,Juventus,home,Higuaín,69,False,False
+UCL_2017-18_290,2017-18,Juventus,home,Mandžukić,80,False,False
+UCL_2017-18_291,2017-18,Juventus,home,Pjanić,29,False,False
+UCL_2017-18_291,2017-18,Juventus,home,Mandžukić,84,False,False
+UCL_2017-18_291,2017-18,Sporting CP,away,Alex Sandro,12,False,True
+UCL_2017-18_292,2017-18,Barcelona,home,Nikolaou,18,False,True
+UCL_2017-18_292,2017-18,Barcelona,home,Messi,61,False,False
+UCL_2017-18_292,2017-18,Barcelona,home,Digne,64,False,False
+UCL_2017-18_292,2017-18,Olympiacos,away,Nikolaou,90,False,False
+UCL_2017-18_293,2017-18,Sporting CP,home,Bruno César,20,False,False
+UCL_2017-18_293,2017-18,Juventus,away,Higuaín,79,False,False
+UCL_2017-18_296,2017-18,Sporting CP,home,Dost,40,False,False
+UCL_2017-18_296,2017-18,Sporting CP,home,Dost,66,False,False
+UCL_2017-18_296,2017-18,Sporting CP,home,Bruno César,43,False,False
+UCL_2017-18_296,2017-18,Olympiacos,away,Odjidja-Ofoe,86,False,False
+UCL_2017-18_297,2017-18,Barcelona,home,Alcácer,59,False,False
+UCL_2017-18_297,2017-18,Barcelona,home,Mathieu,90+1,False,True
+UCL_2017-18_298,2017-18,Juventus,away,Cuadrado,15,False,False
+UCL_2017-18_298,2017-18,Juventus,away,Bernardeschi,90,False,False
+UCL_2017-18_299,2017-18,Maribor,home,Bohar,85,False,False
+UCL_2017-18_299,2017-18,Spartak Moscow,away,Samedov,59,False,False
+UCL_2017-18_300,2017-18,Liverpool,home,Firmino,21,False,False
+UCL_2017-18_300,2017-18,Liverpool,home,Salah,37,False,False
+UCL_2017-18_300,2017-18,Sevilla,away,Ben Yedder,5,False,False
+UCL_2017-18_300,2017-18,Sevilla,away,Correa,72,False,False
+UCL_2017-18_301,2017-18,Sevilla,home,Ben Yedder,27,False,False
+UCL_2017-18_301,2017-18,Sevilla,home,Ben Yedder,38,False,False
+UCL_2017-18_301,2017-18,Sevilla,home,Ben Yedder,83,True,False
+UCL_2017-18_302,2017-18,Spartak Moscow,home,Fernando,23,False,False
+UCL_2017-18_302,2017-18,Liverpool,away,Coutinho,31,False,False
+UCL_2017-18_303,2017-18,Spartak Moscow,home,Promes,18,False,False
+UCL_2017-18_303,2017-18,Spartak Moscow,home,Promes,90,False,False
+UCL_2017-18_303,2017-18,Spartak Moscow,home,Melgarejo,58,False,False
+UCL_2017-18_303,2017-18,Spartak Moscow,home,Glushakov,67,False,False
+UCL_2017-18_303,2017-18,Spartak Moscow,home,Luiz Adriano,74,False,False
+UCL_2017-18_303,2017-18,Sevilla,away,Kjær,30,False,False
+UCL_2017-18_304,2017-18,Liverpool,away,Firmino,4,False,False
+UCL_2017-18_304,2017-18,Liverpool,away,Firmino,54,False,False
+UCL_2017-18_304,2017-18,Liverpool,away,Coutinho,13,False,False
+UCL_2017-18_304,2017-18,Liverpool,away,Salah,19,False,False
+UCL_2017-18_304,2017-18,Liverpool,away,Salah,40,False,False
+UCL_2017-18_304,2017-18,Liverpool,away,Oxlade-Chamberlain,86,False,False
+UCL_2017-18_304,2017-18,Liverpool,away,Alexander-Arnold,90,False,False
+UCL_2017-18_305,2017-18,Sevilla,home,Lenglet,30,False,False
+UCL_2017-18_305,2017-18,Sevilla,home,Banega,59,False,False
+UCL_2017-18_305,2017-18,Spartak Moscow,away,Zé Luís,78,False,False
+UCL_2017-18_306,2017-18,Liverpool,home,Salah,49,False,False
+UCL_2017-18_306,2017-18,Liverpool,home,Can,64,False,False
+UCL_2017-18_306,2017-18,Liverpool,home,Sturridge,90,False,False
+UCL_2017-18_307,2017-18,Spartak Moscow,home,Zé Luís,82,False,False
+UCL_2017-18_307,2017-18,Maribor,away,Mešanović,90+2,False,False
+UCL_2017-18_308,2017-18,Sevilla,home,Ben Yedder,51,False,False
+UCL_2017-18_308,2017-18,Sevilla,home,Ben Yedder,60,True,False
+UCL_2017-18_308,2017-18,Sevilla,home,Pizarro,90+3,False,False
+UCL_2017-18_308,2017-18,Liverpool,away,Firmino,2,False,False
+UCL_2017-18_308,2017-18,Liverpool,away,Firmino,30,False,False
+UCL_2017-18_308,2017-18,Liverpool,away,Mané,22,False,False
+UCL_2017-18_309,2017-18,Maribor,home,Tavares,10,False,False
+UCL_2017-18_309,2017-18,Sevilla,away,Ganso,75,False,False
+UCL_2017-18_310,2017-18,Liverpool,home,Coutinho,4,True,False
+UCL_2017-18_310,2017-18,Liverpool,home,Coutinho,15,False,False
+UCL_2017-18_310,2017-18,Liverpool,home,Coutinho,50,False,False
+UCL_2017-18_310,2017-18,Liverpool,home,Firmino,19,False,False
+UCL_2017-18_310,2017-18,Liverpool,home,Mané,47,False,False
+UCL_2017-18_310,2017-18,Liverpool,home,Mané,76,False,False
+UCL_2017-18_310,2017-18,Liverpool,home,Salah,86,False,False
+UCL_2017-18_311,2017-18,Manchester City,away,Stones,2,False,False
+UCL_2017-18_311,2017-18,Manchester City,away,Stones,63,False,False
+UCL_2017-18_311,2017-18,Manchester City,away,Agüero,10,False,False
+UCL_2017-18_311,2017-18,Manchester City,away,Gabriel Jesus,25,False,False
+UCL_2017-18_312,2017-18,Shakhtar Donetsk,home,Taison,15,False,False
+UCL_2017-18_312,2017-18,Shakhtar Donetsk,home,Ferreyra,58,False,False
+UCL_2017-18_312,2017-18,Napoli,away,Milik,72,True,False
+UCL_2017-18_313,2017-18,Napoli,home,Insigne,7,False,False
+UCL_2017-18_313,2017-18,Napoli,home,Mertens,49,False,False
+UCL_2017-18_313,2017-18,Napoli,home,Callejón,70,False,False
+UCL_2017-18_313,2017-18,Feyenoord,away,Amrabat,90+3,False,False
+UCL_2017-18_314,2017-18,Manchester City,home,De Bruyne,48,False,False
+UCL_2017-18_314,2017-18,Manchester City,home,Sterling,90,False,False
+UCL_2017-18_315,2017-18,Manchester City,home,Sterling,9,False,False
+UCL_2017-18_315,2017-18,Manchester City,home,Gabriel Jesus,13,False,False
+UCL_2017-18_315,2017-18,Napoli,away,Diawara,73,True,False
+UCL_2017-18_316,2017-18,Feyenoord,home,Berghuis,8,False,False
+UCL_2017-18_316,2017-18,Shakhtar Donetsk,away,Bernard,24,False,False
+UCL_2017-18_316,2017-18,Shakhtar Donetsk,away,Bernard,54,False,False
+UCL_2017-18_317,2017-18,Napoli,home,Insigne,21,False,False
+UCL_2017-18_317,2017-18,Napoli,home,Jorginho,62,True,False
+UCL_2017-18_317,2017-18,Manchester City,away,Otamendi,34,False,False
+UCL_2017-18_317,2017-18,Manchester City,away,Stones,48,False,False
+UCL_2017-18_317,2017-18,Manchester City,away,Agüero,69,False,False
+UCL_2017-18_317,2017-18,Manchester City,away,Sterling,90+2,False,False
+UCL_2017-18_318,2017-18,Shakhtar Donetsk,home,Ferreyra,14,False,False
+UCL_2017-18_318,2017-18,Shakhtar Donetsk,home,Marlos,17,False,False
+UCL_2017-18_318,2017-18,Shakhtar Donetsk,home,Marlos,68,False,False
+UCL_2017-18_318,2017-18,Feyenoord,away,Jørgensen,12,False,False
+UCL_2017-18_319,2017-18,Manchester City,home,Sterling,88,False,False
+UCL_2017-18_320,2017-18,Napoli,home,Insigne,56,False,False
+UCL_2017-18_320,2017-18,Napoli,home,Zieliński,81,False,False
+UCL_2017-18_320,2017-18,Napoli,home,Mertens,83,False,False
+UCL_2017-18_321,2017-18,Feyenoord,home,Jørgensen,33,False,False
+UCL_2017-18_321,2017-18,Feyenoord,home,St. Juste,90+1,False,False
+UCL_2017-18_321,2017-18,Napoli,away,Zieliński,2,False,False
+UCL_2017-18_322,2017-18,Shakhtar Donetsk,home,Bernard,26,False,False
+UCL_2017-18_322,2017-18,Shakhtar Donetsk,home,Ismaily,32,False,False
+UCL_2017-18_322,2017-18,Manchester City,away,Agüero,90+2,True,False
+UCL_2017-18_323,2017-18,RB Leipzig,home,Forsberg,33,False,False
+UCL_2017-18_323,2017-18,Monaco,away,Tielemans,34,False,False
+UCL_2017-18_324,2017-18,Porto,home,Tošić,21,False,True
+UCL_2017-18_324,2017-18,Beşiktaş,away,Talisca,13,False,False
+UCL_2017-18_324,2017-18,Beşiktaş,away,Tosun,28,False,False
+UCL_2017-18_324,2017-18,Beşiktaş,away,Babel,86,False,False
+UCL_2017-18_325,2017-18,Beşiktaş,home,Babel,11,False,False
+UCL_2017-18_325,2017-18,Beşiktaş,home,Talisca,43,False,False
+UCL_2017-18_326,2017-18,Porto,away,Aboubakar,31,False,False
+UCL_2017-18_326,2017-18,Porto,away,Aboubakar,69,False,False
+UCL_2017-18_326,2017-18,Porto,away,Layún,89,False,False
+UCL_2017-18_327,2017-18,Monaco,home,Falcao,30,False,False
+UCL_2017-18_327,2017-18,Beşiktaş,away,Tosun,34,False,False
+UCL_2017-18_327,2017-18,Beşiktaş,away,Tosun,54,False,False
+UCL_2017-18_328,2017-18,RB Leipzig,home,Orbán,8,False,False
+UCL_2017-18_328,2017-18,RB Leipzig,home,Forsberg,38,False,False
+UCL_2017-18_328,2017-18,RB Leipzig,home,Augustin,41,False,False
+UCL_2017-18_328,2017-18,Porto,away,Aboubakar,18,False,False
+UCL_2017-18_328,2017-18,Porto,away,Marcano,44,False,False
+UCL_2017-18_329,2017-18,Beşiktaş,home,Tosun,54,True,False
+UCL_2017-18_329,2017-18,Monaco,away,Lopes,45+1,False,False
+UCL_2017-18_330,2017-18,Porto,home,Herrera,13,False,False
+UCL_2017-18_330,2017-18,Porto,home,D. Pereira,61,False,False
+UCL_2017-18_330,2017-18,Porto,home,M. Pereira,90+3,False,False
+UCL_2017-18_330,2017-18,RB Leipzig,away,Werner,48,False,False
+UCL_2017-18_331,2017-18,Beşiktaş,home,Talisca,41,False,False
+UCL_2017-18_331,2017-18,Porto,away,Felipe,29,False,False
+UCL_2017-18_332,2017-18,Monaco,home,Falcao,43,False,False
+UCL_2017-18_332,2017-18,RB Leipzig,away,Jemerson,6,False,True
+UCL_2017-18_332,2017-18,RB Leipzig,away,Werner,9,False,False
+UCL_2017-18_332,2017-18,RB Leipzig,away,Werner,31,True,False
+UCL_2017-18_332,2017-18,RB Leipzig,away,Keïta,45,False,False
+UCL_2017-18_333,2017-18,RB Leipzig,home,Keïta,87,False,False
+UCL_2017-18_333,2017-18,Beşiktaş,away,Negredo,10,True,False
+UCL_2017-18_333,2017-18,Beşiktaş,away,Talisca,90,False,False
+UCL_2017-18_334,2017-18,Porto,home,Aboubakar,9,False,False
+UCL_2017-18_334,2017-18,Porto,home,Aboubakar,33,False,False
+UCL_2017-18_334,2017-18,Porto,home,Brahimi,45,False,False
+UCL_2017-18_334,2017-18,Porto,home,Telles,65,False,False
+UCL_2017-18_334,2017-18,Porto,home,Soares,88,False,False
+UCL_2017-18_334,2017-18,Monaco,away,Glik,61,True,False
+UCL_2017-18_334,2017-18,Monaco,away,Falcao,78,False,False
+UCL_2017-18_335,2017-18,Real Madrid,home,Ronaldo,12,False,False
+UCL_2017-18_335,2017-18,Real Madrid,home,Ronaldo,51,True,False
+UCL_2017-18_335,2017-18,Real Madrid,home,Ramos,61,False,False
+UCL_2017-18_336,2017-18,Tottenham Hotspur,home,Son Heung-min,4,False,False
+UCL_2017-18_336,2017-18,Tottenham Hotspur,home,Kane,15,False,False
+UCL_2017-18_336,2017-18,Tottenham Hotspur,home,Kane,60,False,False
+UCL_2017-18_336,2017-18,Borussia Dortmund,away,Yarmolenko,11,False,False
+UCL_2017-18_337,2017-18,Borussia Dortmund,home,Aubameyang,54,False,False
+UCL_2017-18_337,2017-18,Real Madrid,away,Bale,18,False,False
+UCL_2017-18_337,2017-18,Real Madrid,away,Ronaldo,50,False,False
+UCL_2017-18_337,2017-18,Real Madrid,away,Ronaldo,79,False,False
+UCL_2017-18_338,2017-18,Tottenham Hotspur,away,Kane,39,False,False
+UCL_2017-18_338,2017-18,Tottenham Hotspur,away,Kane,62,False,False
+UCL_2017-18_338,2017-18,Tottenham Hotspur,away,Kane,67,False,False
+UCL_2017-18_339,2017-18,APOEL,home,Poté,62,False,False
+UCL_2017-18_339,2017-18,Borussia Dortmund,away,Papastathopoulos,67,False,False
+UCL_2017-18_340,2017-18,Real Madrid,home,Ronaldo,43,True,False
+UCL_2017-18_340,2017-18,Tottenham Hotspur,away,Varane,28,False,True
+UCL_2017-18_341,2017-18,Borussia Dortmund,home,Guerreiro,29,False,False
+UCL_2017-18_341,2017-18,APOEL,away,Poté,51,False,False
+UCL_2017-18_342,2017-18,Tottenham Hotspur,home,Alli,27,False,False
+UCL_2017-18_342,2017-18,Tottenham Hotspur,home,Alli,56,False,False
+UCL_2017-18_342,2017-18,Tottenham Hotspur,home,Eriksen,65,False,False
+UCL_2017-18_342,2017-18,Real Madrid,away,Ronaldo,80,False,False
+UCL_2017-18_343,2017-18,Real Madrid,away,Modrić,23,False,False
+UCL_2017-18_343,2017-18,Real Madrid,away,Benzema,39,False,False
+UCL_2017-18_343,2017-18,Real Madrid,away,Benzema,45+1,False,False
+UCL_2017-18_343,2017-18,Real Madrid,away,Nacho,41,False,False
+UCL_2017-18_343,2017-18,Real Madrid,away,Ronaldo,49,False,False
+UCL_2017-18_343,2017-18,Real Madrid,away,Ronaldo,54,False,False
+UCL_2017-18_344,2017-18,Borussia Dortmund,home,Aubameyang,31,False,False
+UCL_2017-18_344,2017-18,Tottenham Hotspur,away,Kane,49,False,False
+UCL_2017-18_344,2017-18,Tottenham Hotspur,away,Son Heung-min,76,False,False
+UCL_2017-18_345,2017-18,Real Madrid,home,Mayoral,8,False,False
+UCL_2017-18_345,2017-18,Real Madrid,home,Ronaldo,12,False,False
+UCL_2017-18_345,2017-18,Real Madrid,home,Vázquez,81,False,False
+UCL_2017-18_345,2017-18,Borussia Dortmund,away,Aubameyang,43,False,False
+UCL_2017-18_345,2017-18,Borussia Dortmund,away,Aubameyang,49,False,False
+UCL_2017-18_346,2017-18,Tottenham Hotspur,home,Llorente,20,False,False
+UCL_2017-18_346,2017-18,Tottenham Hotspur,home,Son Heung-min,37,False,False
+UCL_2017-18_346,2017-18,Tottenham Hotspur,home,Nkoudou,80,False,False
+UCL_2017-18_347,2017-18,Juventus,home,Higuaín,2,False,False
+UCL_2017-18_347,2017-18,Juventus,home,Higuaín,9,True,False
+UCL_2017-18_347,2017-18,Tottenham Hotspur,away,Kane,35,False,False
+UCL_2017-18_347,2017-18,Tottenham Hotspur,away,Eriksen,71,False,False
+UCL_2017-18_348,2017-18,Tottenham Hotspur,home,Son Heung-min,39,False,False
+UCL_2017-18_348,2017-18,Juventus,away,Higuaín,64,False,False
+UCL_2017-18_348,2017-18,Juventus,away,Dybala,67,False,False
+UCL_2017-18_349,2017-18,Manchester City,away,Gündoğan,14,False,False
+UCL_2017-18_349,2017-18,Manchester City,away,Gündoğan,53,False,False
+UCL_2017-18_349,2017-18,Manchester City,away,B. Silva,18,False,False
+UCL_2017-18_349,2017-18,Manchester City,away,Agüero,23,False,False
+UCL_2017-18_350,2017-18,Manchester City,home,Gabriel Jesus,8,False,False
+UCL_2017-18_350,2017-18,Basel,away,Elyounoussi,17,False,False
+UCL_2017-18_350,2017-18,Basel,away,Lang,71,False,False
+UCL_2017-18_351,2017-18,Liverpool,away,Mané,25,False,False
+UCL_2017-18_351,2017-18,Liverpool,away,Mané,53,False,False
+UCL_2017-18_351,2017-18,Liverpool,away,Mané,85,False,False
+UCL_2017-18_351,2017-18,Liverpool,away,Salah,29,False,False
+UCL_2017-18_351,2017-18,Liverpool,away,Firmino,69,False,False
+UCL_2017-18_354,2017-18,Manchester United,home,Lukaku,84,False,False
+UCL_2017-18_354,2017-18,Sevilla,away,Ben Yedder,74,False,False
+UCL_2017-18_354,2017-18,Sevilla,away,Ben Yedder,78,False,False
+UCL_2017-18_355,2017-18,Real Madrid,home,Ronaldo,45,True,False
+UCL_2017-18_355,2017-18,Real Madrid,home,Ronaldo,83,False,False
+UCL_2017-18_355,2017-18,Real Madrid,home,Marcelo,86,False,False
+UCL_2017-18_355,2017-18,Paris Saint-Germain,away,Rabiot,33,False,False
+UCL_2017-18_356,2017-18,Paris Saint-Germain,home,Cavani,71,False,False
+UCL_2017-18_356,2017-18,Real Madrid,away,Ronaldo,51,False,False
+UCL_2017-18_356,2017-18,Real Madrid,away,Casemiro,80,False,False
+UCL_2017-18_357,2017-18,Shakhtar Donetsk,home,Ferreyra,52,False,False
+UCL_2017-18_357,2017-18,Shakhtar Donetsk,home,Fred,71,False,False
+UCL_2017-18_357,2017-18,Roma,away,Ünder,41,False,False
+UCL_2017-18_358,2017-18,Roma,home,Džeko,52,False,False
+UCL_2017-18_359,2017-18,Chelsea,home,Willian,62,False,False
+UCL_2017-18_359,2017-18,Barcelona,away,Messi,75,False,False
+UCL_2017-18_360,2017-18,Barcelona,home,Messi,3,False,False
+UCL_2017-18_360,2017-18,Barcelona,home,Messi,63,False,False
+UCL_2017-18_360,2017-18,Barcelona,home,Dembélé,20,False,False
+UCL_2017-18_361,2017-18,Bayern Munich,home,Müller,43,False,False
+UCL_2017-18_361,2017-18,Bayern Munich,home,Müller,66,False,False
+UCL_2017-18_361,2017-18,Bayern Munich,home,Coman,53,False,False
+UCL_2017-18_361,2017-18,Bayern Munich,home,Lewandowski,79,False,False
+UCL_2017-18_361,2017-18,Bayern Munich,home,Lewandowski,88,False,False
+UCL_2017-18_362,2017-18,Beşiktaş,home,Vágner Love,59,False,False
+UCL_2017-18_362,2017-18,Bayern Munich,away,Thiago,18,False,False
+UCL_2017-18_362,2017-18,Bayern Munich,away,Gönül,46,False,True
+UCL_2017-18_362,2017-18,Bayern Munich,away,Wagner,84,False,False
+UCL_2017-18_363,2017-18,Barcelona,home,De Rossi,38,False,True
+UCL_2017-18_363,2017-18,Barcelona,home,Manolas,55,False,True
+UCL_2017-18_363,2017-18,Barcelona,home,Piqué,59,False,False
+UCL_2017-18_363,2017-18,Barcelona,home,L. Suárez,87,False,False
+UCL_2017-18_363,2017-18,Roma,away,Džeko,80,False,False
+UCL_2017-18_364,2017-18,Roma,home,Džeko,6,False,False
+UCL_2017-18_364,2017-18,Roma,home,De Rossi,58,True,False
+UCL_2017-18_364,2017-18,Roma,home,Manolas,82,False,False
+UCL_2017-18_365,2017-18,Sevilla,home,Sarabia,31,False,False
+UCL_2017-18_365,2017-18,Bayern Munich,away,Navas,37,False,True
+UCL_2017-18_365,2017-18,Bayern Munich,away,Thiago,68,False,False
+UCL_2017-18_367,2017-18,Real Madrid,away,Ronaldo,3,False,False
+UCL_2017-18_367,2017-18,Real Madrid,away,Ronaldo,64,False,False
+UCL_2017-18_367,2017-18,Real Madrid,away,Marcelo,72,False,False
+UCL_2017-18_368,2017-18,Real Madrid,home,Ronaldo,90+8,True,False
+UCL_2017-18_368,2017-18,Juventus,away,Mandžukić,2,False,False
+UCL_2017-18_368,2017-18,Juventus,away,Mandžukić,37,False,False
+UCL_2017-18_368,2017-18,Juventus,away,Matuidi,61,False,False
+UCL_2017-18_369,2017-18,Liverpool,home,Salah,12,False,False
+UCL_2017-18_369,2017-18,Liverpool,home,Oxlade-Chamberlain,21,False,False
+UCL_2017-18_369,2017-18,Liverpool,home,Mané,31,False,False
+UCL_2017-18_370,2017-18,Manchester City,home,Gabriel Jesus,2,False,False
+UCL_2017-18_370,2017-18,Liverpool,away,Salah,56,False,False
+UCL_2017-18_370,2017-18,Liverpool,away,Firmino,77,False,False
+UCL_2017-18_371,2017-18,Bayern Munich,home,Kimmich,28,False,False
+UCL_2017-18_371,2017-18,Real Madrid,away,Marcelo,44,False,False
+UCL_2017-18_371,2017-18,Real Madrid,away,Asensio,57,False,False
+UCL_2017-18_372,2017-18,Real Madrid,home,Benzema,11,False,False
+UCL_2017-18_372,2017-18,Real Madrid,home,Benzema,46,False,False
+UCL_2017-18_372,2017-18,Bayern Munich,away,Kimmich,3,False,False
+UCL_2017-18_372,2017-18,Bayern Munich,away,Rodríguez,63,False,False
+UCL_2017-18_373,2017-18,Liverpool,home,Salah,36,False,False
+UCL_2017-18_373,2017-18,Liverpool,home,Salah,45+1,False,False
+UCL_2017-18_373,2017-18,Liverpool,home,Mané,56,False,False
+UCL_2017-18_373,2017-18,Liverpool,home,Firmino,61,False,False
+UCL_2017-18_373,2017-18,Liverpool,home,Firmino,69,False,False
+UCL_2017-18_373,2017-18,Roma,away,Džeko,81,False,False
+UCL_2017-18_373,2017-18,Roma,away,Perotti,85,True,False
+UCL_2017-18_374,2017-18,Roma,home,Milner,15,False,True
+UCL_2017-18_374,2017-18,Roma,home,Džeko,52,False,False
+UCL_2017-18_374,2017-18,Roma,home,Nainggolan,86,False,False
+UCL_2017-18_374,2017-18,Roma,home,Nainggolan,90+4,True,False
+UCL_2017-18_374,2017-18,Liverpool,away,Mané,9,False,False
+UCL_2017-18_374,2017-18,Liverpool,away,Wijnaldum,25,False,False
+UCL_2017-18_375,2017-18,Real Madrid,home,Benzema,51,False,False
+UCL_2017-18_375,2017-18,Real Madrid,home,Bale,63,False,False
+UCL_2017-18_375,2017-18,Real Madrid,home,Bale,83,False,False
+UCL_2017-18_375,2017-18,Liverpool,away,Mané,55,False,False
