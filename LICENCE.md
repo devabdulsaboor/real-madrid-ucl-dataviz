@@ -19,7 +19,7 @@ This project uses factual information collected from English Wikipedia articles 
 
 Wikipedia content is generally available under the CC BY-SA 4.0 licence, subject to applicable exceptions and third-party rights.
 
-The original source URLs, applicable licences, terms of use and attribution information are documented in [`sources-and-licences.md`](sources-and-licences.md).
+The original source URLs, applicable licences, terms of use and attribution information are documented in [`sources-and-licences.md`](methods/sources-and-licences.md).
 
 The project's own licence does not override or replace the licences or rights applicable to third-party material.
 
