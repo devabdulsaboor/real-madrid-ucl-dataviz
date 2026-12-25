@@ -1,0 +1,40 @@
+match_id,season,stage,match_date,home_team,away_team,score_raw,stadium_raw,attendance_raw,source_url
+UCL_2015-16_002,2015-16,Group Stage,15 September 2015 ( 2015-09-15 ),Real Madrid,Shakhtar Donetsk,4–0,Santiago Bernabéu,"66,389",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_004,2015-16,Group Stage,30 September 2015 ( 2015-09-30 ),Malmö FF,Real Madrid,0–2,Swedbank Stadion,"20,500",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_006,2015-16,Group Stage,21 October 2015 ( 2015-10-21 ),Paris Saint-Germain,Real Madrid,0–0,Parc des Princes,"46,858",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_008,2015-16,Group Stage,3 November 2015 ( 2015-11-03 ),Real Madrid,Paris Saint-Germain,1–0,Santiago Bernabéu,"78,300",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_010,2015-16,Group Stage,25 November 2015 ( 2015-11-25 ),Shakhtar Donetsk,Real Madrid,3–4,Arena Lviv,"33,990",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_012,2015-16,Group Stage,8 December 2015 ( 2015-12-08 ),Real Madrid,Malmö FF,8–0,Santiago Bernabéu,"60,663",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_group_stage
+UCL_2015-16_099,2015-16,Round of 16,17 February 2016 ( 2016-02-17 ),Roma,Real Madrid,0–2,Stadio Olimpico,"55,612",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_100,2015-16,Round of 16,8 March 2016 ( 2016-03-08 ),Real Madrid,Roma,2–0,Santiago Bernabéu,"76,654",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_113,2015-16,Quarter-finals,6 April 2016 ( 2016-04-06 ),VfL Wolfsburg,Real Madrid,2–0,Volkswagen Arena,"26,400",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_114,2015-16,Quarter-finals,12 April 2016 ( 2016-04-12 ),Real Madrid,VfL Wolfsburg,3–0,Santiago Bernabéu,"76,684",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_121,2015-16,Semi-finals,26 April 2016 ( 2016-04-26 ),Manchester City,Real Madrid,0–0,City of Manchester Stadium,"52,221",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_122,2015-16,Semi-finals,4 May 2016 ( 2016-05-04 ),Real Madrid,Manchester City,1–0,Santiago Bernabéu,"78,300",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2015-16_125,2015-16,Final,28 May 2016 ( 2016-05-28 ),Real Madrid,Atlético Madrid,1–1 ( a.e.t. ),San Siro,"71,942",https://en.wikipedia.org/wiki/2015–16_UEFA_Champions_League_knockout_phase
+UCL_2016-17_186,2016-17,Group Stage,14 September 2016 ( 2016-09-14 ),Real Madrid,Sporting CP,2–1,Santiago Bernabéu,"72,179",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_188,2016-17,Group Stage,27 September 2016 ( 2016-09-27 ),Borussia Dortmund,Real Madrid,2–2,Westfalenstadion,"65,849",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_191,2016-17,Group Stage,18 October 2016 ( 2016-10-18 ),Real Madrid,Legia Warsaw,5–1,Santiago Bernabéu,"70,251",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_193,2016-17,Group Stage,2 November 2016 ( 2016-11-02 ),Legia Warsaw,Real Madrid,3–3,Polish Army Stadium,0,https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_194,2016-17,Group Stage,22 November 2016 ( 2016-11-22 ),Sporting CP,Real Madrid,1–2,Estádio José Alvalade,"50,046",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_196,2016-17,Group Stage,7 December 2016 ( 2016-12-07 ),Real Madrid,Borussia Dortmund,2–2,Santiago Bernabéu,"76,894",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_group_stage
+UCL_2016-17_224,2016-17,Round of 16,15 February 2017 ( 2017-02-15 ),Real Madrid,Napoli,3–1,Santiago Bernabéu,"78,000",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_225,2016-17,Round of 16,7 March 2017 ( 2017-03-07 ),Napoli,Real Madrid,1–3,Stadio San Paolo,"56,695",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_242,2016-17,Quarter-finals,12 April 2017 ( 2017-04-12 ),Bayern Munich,Real Madrid,1–2,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_243,2016-17,Quarter-finals,18 April 2017 ( 2017-04-18 ),Real Madrid,Bayern Munich,4–2 ( a.e.t. ),Santiago Bernabéu,"78,346",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_246,2016-17,Semi-finals,2 May 2017 ( 2017-05-02 ),Real Madrid,Atlético Madrid,3–0,Santiago Bernabéu,"77,609",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_247,2016-17,Semi-finals,10 May 2017 ( 2017-05-10 ),Atlético Madrid,Real Madrid,2–1,Vicente Calderón,"53,422",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2016-17_250,2016-17,Final,3 June 2017 ( 2017-06-03 ),Juventus,Real Madrid,1–4,Millennium Stadium,"65,842",https://en.wikipedia.org/wiki/2016–17_UEFA_Champions_League_knockout_phase
+UCL_2017-18_335,2017-18,Group Stage,13 September 2017 ( 2017-09-13 ),Real Madrid,APOEL,3–0,Santiago Bernabéu,"71,060",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_337,2017-18,Group Stage,26 September 2017 ( 2017-09-26 ),Borussia Dortmund,Real Madrid,1–3,Westfalenstadion,"65,849",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_340,2017-18,Group Stage,17 October 2017 ( 2017-10-17 ),Real Madrid,Tottenham Hotspur,1–1,Santiago Bernabéu,"76,589",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_342,2017-18,Group Stage,1 November 2017 ( 2017-11-01 ),Tottenham Hotspur,Real Madrid,3–1,Wembley Stadium,"83,782",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_343,2017-18,Group Stage,21 November 2017 ( 2017-11-21 ),APOEL,Real Madrid,0–6,GSP Stadium,"19,705",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_345,2017-18,Group Stage,6 December 2017 ( 2017-12-06 ),Real Madrid,Borussia Dortmund,3–2,Santiago Bernabéu,"73,323",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_group_stage
+UCL_2017-18_355,2017-18,Round of 16,14 February 2018 ( 2018-02-14 ),Real Madrid,Paris Saint-Germain,3–1,Santiago Bernabéu,"78,158",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_356,2017-18,Round of 16,6 March 2018 ( 2018-03-06 ),Paris Saint-Germain,Real Madrid,1–2,Parc des Princes,"46,585",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_367,2017-18,Quarter-finals,3 April 2018 ( 2018-04-03 ),Juventus,Real Madrid,0–3,Juventus Stadium,"40,849",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_368,2017-18,Quarter-finals,11 April 2018 ( 2018-04-11 ),Real Madrid,Juventus,1–3,Santiago Bernabéu,"75,796",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_371,2017-18,Semi-finals,25 April 2018 ( 2018-04-25 ),Bayern Munich,Real Madrid,1–2,Allianz Arena,"70,000",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_372,2017-18,Semi-finals,1 May 2018 ( 2018-05-01 ),Real Madrid,Bayern Munich,2–2,Santiago Bernabéu,"77,459",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
+UCL_2017-18_375,2017-18,Final,26 May 2018 ( 2018-05-26 ),Real Madrid,Liverpool,3–1,NSC Olimpiyskiy Stadium,"61,561",https://en.wikipedia.org/wiki/2017–18_UEFA_Champions_League_knockout_phase
