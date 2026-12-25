@@ -1,0 +1,138 @@
+match_id,season,scoring_team,team_side,player_name,minute,is_penalty,is_own_goal,goal_type,base_minute,added_minute,time_interval,player_name_clean,position_raw,position_group
+UCL_2015-16_002,2015-16,Real Madrid,home,Benzema,30,False,False,Scored,30,0,16–30,Karim Benzema,FW,Forward
+UCL_2015-16_002,2015-16,Real Madrid,home,Ronaldo,55,True,False,Scored,55,0,46–60,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_002,2015-16,Real Madrid,home,Ronaldo,63,True,False,Scored,63,0,61–75,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_002,2015-16,Real Madrid,home,Ronaldo,81,False,False,Scored,81,0,76–90,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_004,2015-16,Real Madrid,away,Ronaldo,29,False,False,Scored,29,0,16–30,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_004,2015-16,Real Madrid,away,Ronaldo,90,False,False,Scored,90,0,76–90,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_008,2015-16,Real Madrid,home,Nacho,35,False,False,Scored,35,0,31–45,Nacho,DF,Defender
+UCL_2015-16_010,2015-16,Shakhtar Donetsk,home,Teixeira,77,True,False,Conceded,77,0,76–90,Teixeira,,Opponent
+UCL_2015-16_010,2015-16,Shakhtar Donetsk,home,Teixeira,88,False,False,Conceded,88,0,76–90,Teixeira,,Opponent
+UCL_2015-16_010,2015-16,Shakhtar Donetsk,home,Dentinho,83,False,False,Conceded,83,0,76–90,Dentinho,,Opponent
+UCL_2015-16_010,2015-16,Real Madrid,away,Ronaldo,18,False,False,Scored,18,0,16–30,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_010,2015-16,Real Madrid,away,Ronaldo,70,False,False,Scored,70,0,61–75,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_010,2015-16,Real Madrid,away,Modrić,50,False,False,Scored,50,0,46–60,Luka Modrić,MF,Midfielder
+UCL_2015-16_010,2015-16,Real Madrid,away,Carvajal,52,False,False,Scored,52,0,46–60,Dani Carvajal,DF,Defender
+UCL_2015-16_012,2015-16,Real Madrid,home,Benzema,12,False,False,Scored,12,0,1–15,Karim Benzema,FW,Forward
+UCL_2015-16_012,2015-16,Real Madrid,home,Benzema,24,False,False,Scored,24,0,16–30,Karim Benzema,FW,Forward
+UCL_2015-16_012,2015-16,Real Madrid,home,Benzema,74,False,False,Scored,74,0,61–75,Karim Benzema,FW,Forward
+UCL_2015-16_012,2015-16,Real Madrid,home,Ronaldo,39,False,False,Scored,39,0,31–45,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_012,2015-16,Real Madrid,home,Ronaldo,47,False,False,Scored,47,0,46–60,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_012,2015-16,Real Madrid,home,Ronaldo,50,False,False,Scored,50,0,46–60,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_012,2015-16,Real Madrid,home,Ronaldo,59,False,False,Scored,59,0,46–60,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_012,2015-16,Real Madrid,home,Kovačić,70,False,False,Scored,70,0,61–75,Mateo Kovačić,MF,Midfielder
+UCL_2015-16_099,2015-16,Real Madrid,away,Ronaldo,57,False,False,Scored,57,0,46–60,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_099,2015-16,Real Madrid,away,Jesé,86,False,False,Scored,86,0,76–90,Jesé,FW,Forward
+UCL_2015-16_100,2015-16,Real Madrid,home,Ronaldo,64,False,False,Scored,64,0,61–75,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_100,2015-16,Real Madrid,home,Rodríguez,68,False,False,Scored,68,0,61–75,James Rodríguez,MF,Midfielder
+UCL_2015-16_113,2015-16,VfL Wolfsburg,home,Rodriguez,18,True,False,Conceded,18,0,16–30,Rodriguez,,Opponent
+UCL_2015-16_113,2015-16,VfL Wolfsburg,home,Arnold,25,False,False,Conceded,25,0,16–30,Arnold,,Opponent
+UCL_2015-16_114,2015-16,Real Madrid,home,Ronaldo,15,False,False,Scored,15,0,1–15,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_114,2015-16,Real Madrid,home,Ronaldo,17,False,False,Scored,17,0,16–30,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_114,2015-16,Real Madrid,home,Ronaldo,77,False,False,Scored,77,0,76–90,Cristiano Ronaldo,FW,Forward
+UCL_2015-16_122,2015-16,Real Madrid,home,Fernando,20,False,True,Scored,20,0,16–30,Fernando,,Own Goal
+UCL_2015-16_125,2015-16,Real Madrid,home,Ramos,15,False,False,Scored,15,0,1–15,Sergio Ramos,DF,Defender
+UCL_2015-16_125,2015-16,Atlético Madrid,away,Carrasco,79,False,False,Conceded,79,0,76–90,Carrasco,,Opponent
+UCL_2016-17_186,2016-17,Real Madrid,home,Ronaldo,89,False,False,Scored,89,0,76–90,Cristiano Ronaldo,FW,Forward
+UCL_2016-17_186,2016-17,Real Madrid,home,Morata,90+4,False,False,Scored,90,4,76–90,Álvaro Morata,FW,Forward
+UCL_2016-17_186,2016-17,Sporting CP,away,Bruno César,48,False,False,Conceded,48,0,46–60,Bruno César,,Opponent
+UCL_2016-17_188,2016-17,Borussia Dortmund,home,Aubameyang,43,False,False,Conceded,43,0,31–45,Aubameyang,,Opponent
+UCL_2016-17_188,2016-17,Borussia Dortmund,home,Schürrle,87,False,False,Conceded,87,0,76–90,Schürrle,,Opponent
+UCL_2016-17_188,2016-17,Real Madrid,away,Ronaldo,17,False,False,Scored,17,0,16–30,Cristiano Ronaldo,FW,Forward
+UCL_2016-17_188,2016-17,Real Madrid,away,Varane,68,False,False,Scored,68,0,61–75,Raphaël Varane,DF,Defender
+UCL_2016-17_191,2016-17,Real Madrid,home,Bale,16,False,False,Scored,16,0,16–30,Gareth Bale,FW,Forward
+UCL_2016-17_191,2016-17,Real Madrid,home,Jodłowiec,20,False,True,Scored,20,0,16–30,Jodłowiec,,Own Goal
+UCL_2016-17_191,2016-17,Real Madrid,home,Asensio,37,False,False,Scored,37,0,31–45,Marco Asensio,FW,Forward
+UCL_2016-17_191,2016-17,Real Madrid,home,Vázquez,68,False,False,Scored,68,0,61–75,Lucas Vázquez,FW,Forward
+UCL_2016-17_191,2016-17,Real Madrid,home,Morata,84,False,False,Scored,84,0,76–90,Álvaro Morata,FW,Forward
+UCL_2016-17_191,2016-17,Legia Warsaw,away,Radović,22,True,False,Conceded,22,0,16–30,Radović,,Opponent
+UCL_2016-17_193,2016-17,Legia Warsaw,home,Odjidja-Ofoe,40,False,False,Conceded,40,0,31–45,Odjidja-Ofoe,,Opponent
+UCL_2016-17_193,2016-17,Legia Warsaw,home,Radović,58,False,False,Conceded,58,0,46–60,Radović,,Opponent
+UCL_2016-17_193,2016-17,Legia Warsaw,home,Moulin,83,False,False,Conceded,83,0,76–90,Moulin,,Opponent
+UCL_2016-17_193,2016-17,Real Madrid,away,Bale,1,False,False,Scored,1,0,1–15,Gareth Bale,FW,Forward
+UCL_2016-17_193,2016-17,Real Madrid,away,Benzema,35,False,False,Scored,35,0,31–45,Karim Benzema,FW,Forward
+UCL_2016-17_193,2016-17,Real Madrid,away,Kovačić,85,False,False,Scored,85,0,76–90,Mateo Kovačić,MF,Midfielder
+UCL_2016-17_194,2016-17,Sporting CP,home,Silva,80,True,False,Conceded,80,0,76–90,Silva,,Opponent
+UCL_2016-17_194,2016-17,Real Madrid,away,Varane,29,False,False,Scored,29,0,16–30,Raphaël Varane,DF,Defender
+UCL_2016-17_194,2016-17,Real Madrid,away,Benzema,87,False,False,Scored,87,0,76–90,Karim Benzema,FW,Forward
+UCL_2016-17_196,2016-17,Real Madrid,home,Benzema,28,False,False,Scored,28,0,16–30,Karim Benzema,FW,Forward
+UCL_2016-17_196,2016-17,Real Madrid,home,Benzema,53,False,False,Scored,53,0,46–60,Karim Benzema,FW,Forward
+UCL_2016-17_196,2016-17,Borussia Dortmund,away,Aubameyang,60,False,False,Conceded,60,0,46–60,Aubameyang,,Opponent
+UCL_2016-17_196,2016-17,Borussia Dortmund,away,Reus,88,False,False,Conceded,88,0,76–90,Reus,,Opponent
+UCL_2016-17_224,2016-17,Real Madrid,home,Benzema,18,False,False,Scored,18,0,16–30,Karim Benzema,FW,Forward
+UCL_2016-17_224,2016-17,Real Madrid,home,Kroos,49,False,False,Scored,49,0,46–60,Toni Kroos,MF,Midfielder
+UCL_2016-17_224,2016-17,Real Madrid,home,Casemiro,54,False,False,Scored,54,0,46–60,Casemiro,MF,Midfielder
+UCL_2016-17_224,2016-17,Napoli,away,Insigne,8,False,False,Conceded,8,0,1–15,Insigne,,Opponent
+UCL_2016-17_225,2016-17,Napoli,home,Mertens,24,False,False,Conceded,24,0,16–30,Mertens,,Opponent
+UCL_2016-17_225,2016-17,Real Madrid,away,Ramos,52,False,False,Scored,52,0,46–60,Sergio Ramos,DF,Defender
+UCL_2016-17_225,2016-17,Real Madrid,away,Mertens,57,False,True,Scored,57,0,46–60,Mertens,,Own Goal
+UCL_2016-17_225,2016-17,Real Madrid,away,Morata,90+1,False,False,Scored,90,1,76–90,Álvaro Morata,FW,Forward
+UCL_2016-17_242,2016-17,Bayern Munich,home,Vidal,25,False,False,Conceded,25,0,16–30,Vidal,,Opponent
+UCL_2016-17_242,2016-17,Real Madrid,away,Ronaldo,47,False,False,Scored,47,0,46–60,Cristiano Ronaldo,FW,Forward
+UCL_2016-17_242,2016-17,Real Madrid,away,Ronaldo,77,False,False,Scored,77,0,76–90,Cristiano Ronaldo,FW,Forward
+UCL_2016-17_243,2016-17,Real Madrid,home,Ronaldo,76,False,False,Scored,76,0,76–90,Cristiano Ronaldo,FW,Forward
+UCL_2016-17_243,2016-17,Real Madrid,home,Ronaldo,105,False,False,Scored,105,0,91–120,Cristiano Ronaldo,FW,Forward
+UCL_2016-17_243,2016-17,Real Madrid,home,Ronaldo,110,False,False,Scored,110,0,91–120,Cristiano Ronaldo,FW,Forward
+UCL_2016-17_243,2016-17,Real Madrid,home,Asensio,112,False,False,Scored,112,0,91–120,Marco Asensio,FW,Forward
+UCL_2016-17_243,2016-17,Bayern Munich,away,Lewandowski,53,True,False,Conceded,53,0,46–60,Lewandowski,,Opponent
+UCL_2016-17_243,2016-17,Bayern Munich,away,Ramos,78,False,True,Conceded,78,0,76–90,Sergio Ramos,DF,Opponent
+UCL_2016-17_246,2016-17,Real Madrid,home,Ronaldo,10,False,False,Scored,10,0,1–15,Cristiano Ronaldo,FW,Forward
+UCL_2016-17_246,2016-17,Real Madrid,home,Ronaldo,73,False,False,Scored,73,0,61–75,Cristiano Ronaldo,FW,Forward
+UCL_2016-17_246,2016-17,Real Madrid,home,Ronaldo,86,False,False,Scored,86,0,76–90,Cristiano Ronaldo,FW,Forward
+UCL_2016-17_247,2016-17,Atlético Madrid,home,Saúl,12,False,False,Conceded,12,0,1–15,Saúl,,Opponent
+UCL_2016-17_247,2016-17,Atlético Madrid,home,Griezmann,16,True,False,Conceded,16,0,16–30,Griezmann,,Opponent
+UCL_2016-17_247,2016-17,Real Madrid,away,Isco,42,False,False,Scored,42,0,31–45,Isco,MF,Midfielder
+UCL_2016-17_250,2016-17,Juventus,home,Mandžukić,27,False,False,Conceded,27,0,16–30,Mandžukić,,Opponent
+UCL_2016-17_250,2016-17,Real Madrid,away,Ronaldo,20,False,False,Scored,20,0,16–30,Cristiano Ronaldo,FW,Forward
+UCL_2016-17_250,2016-17,Real Madrid,away,Ronaldo,64,False,False,Scored,64,0,61–75,Cristiano Ronaldo,FW,Forward
+UCL_2016-17_250,2016-17,Real Madrid,away,Casemiro,61,False,False,Scored,61,0,61–75,Casemiro,MF,Midfielder
+UCL_2016-17_250,2016-17,Real Madrid,away,Asensio,90,False,False,Scored,90,0,76–90,Marco Asensio,FW,Forward
+UCL_2017-18_335,2017-18,Real Madrid,home,Ronaldo,12,False,False,Scored,12,0,1–15,Cristiano Ronaldo,FW,Forward
+UCL_2017-18_335,2017-18,Real Madrid,home,Ronaldo,51,True,False,Scored,51,0,46–60,Cristiano Ronaldo,FW,Forward
+UCL_2017-18_335,2017-18,Real Madrid,home,Ramos,61,False,False,Scored,61,0,61–75,Sergio Ramos,DF,Defender
+UCL_2017-18_337,2017-18,Borussia Dortmund,home,Aubameyang,54,False,False,Conceded,54,0,46–60,Aubameyang,,Opponent
+UCL_2017-18_337,2017-18,Real Madrid,away,Bale,18,False,False,Scored,18,0,16–30,Gareth Bale,FW,Forward
+UCL_2017-18_337,2017-18,Real Madrid,away,Ronaldo,50,False,False,Scored,50,0,46–60,Cristiano Ronaldo,FW,Forward
+UCL_2017-18_337,2017-18,Real Madrid,away,Ronaldo,79,False,False,Scored,79,0,76–90,Cristiano Ronaldo,FW,Forward
+UCL_2017-18_340,2017-18,Real Madrid,home,Ronaldo,43,True,False,Scored,43,0,31–45,Cristiano Ronaldo,FW,Forward
+UCL_2017-18_340,2017-18,Tottenham Hotspur,away,Varane,28,False,True,Conceded,28,0,16–30,Raphaël Varane,DF,Opponent
+UCL_2017-18_342,2017-18,Tottenham Hotspur,home,Alli,27,False,False,Conceded,27,0,16–30,Alli,,Opponent
+UCL_2017-18_342,2017-18,Tottenham Hotspur,home,Alli,56,False,False,Conceded,56,0,46–60,Alli,,Opponent
+UCL_2017-18_342,2017-18,Tottenham Hotspur,home,Eriksen,65,False,False,Conceded,65,0,61–75,Eriksen,,Opponent
+UCL_2017-18_342,2017-18,Real Madrid,away,Ronaldo,80,False,False,Scored,80,0,76–90,Cristiano Ronaldo,FW,Forward
+UCL_2017-18_343,2017-18,Real Madrid,away,Modrić,23,False,False,Scored,23,0,16–30,Luka Modrić,MF,Midfielder
+UCL_2017-18_343,2017-18,Real Madrid,away,Benzema,39,False,False,Scored,39,0,31–45,Karim Benzema,FW,Forward
+UCL_2017-18_343,2017-18,Real Madrid,away,Benzema,45+1,False,False,Scored,45,1,31–45,Karim Benzema,FW,Forward
+UCL_2017-18_343,2017-18,Real Madrid,away,Nacho,41,False,False,Scored,41,0,31–45,Nacho,DF,Defender
+UCL_2017-18_343,2017-18,Real Madrid,away,Ronaldo,49,False,False,Scored,49,0,46–60,Cristiano Ronaldo,FW,Forward
+UCL_2017-18_343,2017-18,Real Madrid,away,Ronaldo,54,False,False,Scored,54,0,46–60,Cristiano Ronaldo,FW,Forward
+UCL_2017-18_345,2017-18,Real Madrid,home,Mayoral,8,False,False,Scored,8,0,1–15,Borja Mayoral,FW,Forward
+UCL_2017-18_345,2017-18,Real Madrid,home,Ronaldo,12,False,False,Scored,12,0,1–15,Cristiano Ronaldo,FW,Forward
+UCL_2017-18_345,2017-18,Real Madrid,home,Vázquez,81,False,False,Scored,81,0,76–90,Lucas Vázquez,FW,Forward
+UCL_2017-18_345,2017-18,Borussia Dortmund,away,Aubameyang,43,False,False,Conceded,43,0,31–45,Aubameyang,,Opponent
+UCL_2017-18_345,2017-18,Borussia Dortmund,away,Aubameyang,49,False,False,Conceded,49,0,46–60,Aubameyang,,Opponent
+UCL_2017-18_355,2017-18,Real Madrid,home,Ronaldo,45,True,False,Scored,45,0,31–45,Cristiano Ronaldo,FW,Forward
+UCL_2017-18_355,2017-18,Real Madrid,home,Ronaldo,83,False,False,Scored,83,0,76–90,Cristiano Ronaldo,FW,Forward
+UCL_2017-18_355,2017-18,Real Madrid,home,Marcelo,86,False,False,Scored,86,0,76–90,Marcelo,DF,Defender
+UCL_2017-18_355,2017-18,Paris Saint-Germain,away,Rabiot,33,False,False,Conceded,33,0,31–45,Rabiot,,Opponent
+UCL_2017-18_356,2017-18,Paris Saint-Germain,home,Cavani,71,False,False,Conceded,71,0,61–75,Cavani,,Opponent
+UCL_2017-18_356,2017-18,Real Madrid,away,Ronaldo,51,False,False,Scored,51,0,46–60,Cristiano Ronaldo,FW,Forward
+UCL_2017-18_356,2017-18,Real Madrid,away,Casemiro,80,False,False,Scored,80,0,76–90,Casemiro,MF,Midfielder
+UCL_2017-18_367,2017-18,Real Madrid,away,Ronaldo,3,False,False,Scored,3,0,1–15,Cristiano Ronaldo,FW,Forward
+UCL_2017-18_367,2017-18,Real Madrid,away,Ronaldo,64,False,False,Scored,64,0,61–75,Cristiano Ronaldo,FW,Forward
+UCL_2017-18_367,2017-18,Real Madrid,away,Marcelo,72,False,False,Scored,72,0,61–75,Marcelo,DF,Defender
+UCL_2017-18_368,2017-18,Real Madrid,home,Ronaldo,90+8,True,False,Scored,90,8,76–90,Cristiano Ronaldo,FW,Forward
+UCL_2017-18_368,2017-18,Juventus,away,Mandžukić,2,False,False,Conceded,2,0,1–15,Mandžukić,,Opponent
+UCL_2017-18_368,2017-18,Juventus,away,Mandžukić,37,False,False,Conceded,37,0,31–45,Mandžukić,,Opponent
+UCL_2017-18_368,2017-18,Juventus,away,Matuidi,61,False,False,Conceded,61,0,61–75,Matuidi,,Opponent
+UCL_2017-18_371,2017-18,Bayern Munich,home,Kimmich,28,False,False,Conceded,28,0,16–30,Kimmich,,Opponent
+UCL_2017-18_371,2017-18,Real Madrid,away,Marcelo,44,False,False,Scored,44,0,31–45,Marcelo,DF,Defender
+UCL_2017-18_371,2017-18,Real Madrid,away,Asensio,57,False,False,Scored,57,0,46–60,Marco Asensio,FW,Forward
+UCL_2017-18_372,2017-18,Real Madrid,home,Benzema,11,False,False,Scored,11,0,1–15,Karim Benzema,FW,Forward
+UCL_2017-18_372,2017-18,Real Madrid,home,Benzema,46,False,False,Scored,46,0,46–60,Karim Benzema,FW,Forward
+UCL_2017-18_372,2017-18,Bayern Munich,away,Kimmich,3,False,False,Conceded,3,0,1–15,Kimmich,,Opponent
+UCL_2017-18_372,2017-18,Bayern Munich,away,Rodríguez,63,False,False,Conceded,63,0,61–75,James Rodríguez,,Opponent
+UCL_2017-18_375,2017-18,Real Madrid,home,Benzema,51,False,False,Scored,51,0,46–60,Karim Benzema,FW,Forward
+UCL_2017-18_375,2017-18,Real Madrid,home,Bale,63,False,False,Scored,63,0,61–75,Gareth Bale,FW,Forward
+UCL_2017-18_375,2017-18,Real Madrid,home,Bale,83,False,False,Scored,83,0,76–90,Gareth Bale,FW,Forward
+UCL_2017-18_375,2017-18,Liverpool,away,Mané,55,False,False,Conceded,55,0,46–60,Mané,,Opponent
