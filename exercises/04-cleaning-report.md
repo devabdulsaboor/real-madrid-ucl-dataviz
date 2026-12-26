@@ -55,7 +55,7 @@ Files in my repository:
 | Missing `position_group` values (Real Madrid scorers) | Unmapped | 0 |
 | Duplicate rows (`rm_matches` / `rm_goals`) | Unverified | 0 / 0 |
 
-Before cleaning, match dates and scores were stored as unparsed text strings, goal minutes combined stoppage time (`45+2`) as text, and scorer names in goal logs did not match full squad names—preventing automated grouping by time interval or playing position. After cleaning, all 39 matches and 137 goals reconcile exactly, every goal is assigned to a chronological 15-minute interval, and every Real Madrid goal is mapped to a verified playing position or `Own Goal`.
+Before cleaning, match dates and scores were stored as unparsed text strings, goal minutes combined stoppage time (`45+2`) as text, and scorer names in goal logs did not match full squad names, preventing automated grouping by time interval or playing position. After cleaning, all 39 matches and 137 goals reconcile exactly, every goal is assigned to a chronological 15-minute interval, and every Real Madrid goal is mapped to a verified playing position or `Own Goal`.
 
 ---
 
