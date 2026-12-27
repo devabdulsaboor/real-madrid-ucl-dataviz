@@ -1,0 +1,15 @@
+time_interval,goal_type,count,share_pct
+1–15,Conceded,4,10.0
+1–15,Scored,10,10.31
+16–30,Conceded,10,25.0
+16–30,Scored,15,15.46
+31–45,Conceded,5,12.5
+31–45,Scored,11,11.34
+46–60,Conceded,8,20.0
+46–60,Scored,21,21.65
+61–75,Conceded,4,10.0
+61–75,Scored,15,15.46
+76–90,Conceded,9,22.5
+76–90,Scored,22,22.68
+91–120,Conceded,0,0.0
+91–120,Scored,3,3.09
