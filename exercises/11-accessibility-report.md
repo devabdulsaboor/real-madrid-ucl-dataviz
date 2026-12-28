@@ -10,8 +10,8 @@
 
 ### 1. The chart
 
-Before the check: [tests/q1_before_plotly.html](tests/q1_before_plotly.html) (used `#E69F00` for Midfielders).  
-After the fix: [chart-data/q1_plotly.html](chart-data/q1_plotly.html).
+Before the check: [tests/q1_before_plotly.html](../tests/q1_before_plotly.html) (used `#E69F00` for Midfielders).  
+After the fix: [chart-data/q1_plotly.html](../chart-data/q1_plotly.html).
 
 ### 2. Contrast
 
@@ -53,8 +53,8 @@ After the fix: [chart-data/q1_plotly.html](chart-data/q1_plotly.html).
 
 ### 1. The chart
 
-Before the check: [chart-data/q2_seaborn.png](chart-data/q2_seaborn.png).  
-After the fix: [chart-data/q2_seaborn.png](chart-data/q2_seaborn.png) (no changes required; all elements passed on the initial check).
+Before the check: [chart-data/q2_seaborn.png](../chart-data/q2_seaborn.png).  
+After the fix: [chart-data/q2_seaborn.png](../chart-data/q2_seaborn.png) (no changes required; all elements passed on the initial check).
 
 ### 2. Contrast
 
@@ -92,8 +92,8 @@ After the fix: [chart-data/q2_seaborn.png](chart-data/q2_seaborn.png) (no change
 
 ### 1. The chart
 
-Before the check: [tests/q3_before_plotly.html](tests/q3_before_plotly.html) (used `#8FAADC` for Group Stage).  
-After the fix: [chart-data/q3_plotly.html](chart-data/q3_plotly.html).
+Before the check: [tests/q3_before_plotly.html](../tests/q3_before_plotly.html) (used `#8FAADC` for Group Stage).  
+After the fix: [chart-data/q3_plotly.html](../chart-data/q3_plotly.html).
 
 ### 2. Contrast
 
@@ -132,8 +132,8 @@ After the fix: [chart-data/q3_plotly.html](chart-data/q3_plotly.html).
 
 ### 1. The chart
 
-Before the check: [tests/q4_before_plotly.html](tests/q4_before_plotly.html) (used `#E69F00` for Midfielders and identical circle markers for all three series).  
-After the fix: [chart-data/q4_plotly.html](chart-data/q4_plotly.html).
+Before the check: [tests/q4_before_plotly.html](../tests/q4_before_plotly.html) (used `#E69F00` for Midfielders and identical circle markers for all three series).  
+After the fix: [chart-data/q4_plotly.html](../chart-data/q4_plotly.html).
 
 ### 2. Contrast
 
