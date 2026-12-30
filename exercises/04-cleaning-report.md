@@ -1,4 +1,4 @@
-# Exercise 4 · Quality assessment and cleaning of your data
+# Exercise 4 · Quality assessment and cleaning of data
 
 **Primary research question (Q1):** How did goal-scoring timing and playing positions characterize Real Madrid's goals scored and conceded across the 2015–16 to 2017–18 UEFA Champions League campaigns?  
 **Secondary research questions (Q2–Q4):**
