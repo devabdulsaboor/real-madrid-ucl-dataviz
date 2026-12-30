@@ -14,10 +14,10 @@
 | Google Search AI Mode (Gemini-powered) | Clean | Documenting transformations with AI (code comments, `README.md`) | Encouraged: read it again; the documentation must describe what I really did |
 | Google Search AI Mode (Gemini-powered) | Analyze | Asking AI to propose alternative questions, indicators or methods to compare | Encouraged: the final choice is mine, and I justify it |
 | Google Search AI Mode (Gemini-powered) | Analyze | Asking AI to write the code of my analysis | Allowed: I must be able to explain every step |
-| Google Search AI Mode (Gemini-powered) | Visualize | Asking AI to propose alternative chart types to compare, and critiquing finished charts | Encouraged: the final choice is mine, and I justify it; AI confirmation alone is not verification |
-| Google Search AI Mode (Gemini-powered) | Visualize | Asking AI to write chart code (`matplotlib`/`seaborn` and `Plotly`) or help with layout | Allowed: check that the chart shows the right data |
+| Google Search AI Mode (Gemini-powered) | Visualize | Asking AI to propose alternative chart types to compare (Exercise 7), and critiquing finished charts | Encouraged: the final choice is mine, and I justify it; AI confirmation alone is not verification |
+| Google Search AI Mode (Gemini-powered) | Visualize | Asking AI to write chart code (`matplotlib`/`seaborn` and `Plotly`), layout adjustments, and WCAG contrast/colour-blindness check scripts (Exercise 11) | Allowed: check that the chart shows the right data and measure contrast ratios myself |
 | Google Search AI Mode (Gemini-powered) | Present | Correcting grammar, making clearer a text I wrote, or structuring texts | Encouraged / Allowed: read it again and verify every claim; the content stays mine |
-| Google Search AI Mode (Gemini-powered) | Present (Exercise 11) | Asking AI to write the alternative text of a chart | Allowed: read it again; it must say what my chart shows, with my numbers |
+| Google Search AI Mode (Gemini-powered) | Present (Exercise 11) | Asking AI to write the short and long alternative text of each chart | Allowed: read it again; it must say what my chart shows, with my numbers |
 
 I do not plan to use AI in the Find phase (my data sources were already collected from Wikipedia under CC BY-SA 4.0) or for any Restricted tasks. If my plan changes, I will declare what I really do in Appendix A (Generative AI Usage) of my project work.
 
